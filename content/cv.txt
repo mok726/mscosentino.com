@@ -30,6 +30,8 @@ education:
   en: Co.NET — Systems Analyst, BASIC and COBOL programmer (1988–1990)
 - es: Colegio Mariano Moreno — Ciencias Físico-Matemáticas (1986–1989)
   en: Colegio Mariano Moreno — Physics and Mathematics (1986–1989)
+- es: Liceo Naval Militar “Almirante Guillermo Brown” (1984–1985)
+  en: Liceo Naval Militar “Almirante Guillermo Brown” naval military high school (1984–1985)
 
 recognitions_title.es: Reconocimientos
 recognitions_title.en: Recognitions

@@ -47,3 +47,13 @@ achievements:
   en: Represented the company in the Microsoft TAP programs for Windows XP 64-bit, Exchange 2007 SP1, Windows Vista, 2008, 2008 R2 and 7, SQL 2005, Communicator 2005 and 2007, and Office 14.
 - es: Actualización de Windows XP a Vista: creé una imagen autoconfigurable y autoactualizable para más de 1200 equipos nuevos, coordiné la imagen de fábrica con DELL, desarrollé el material de capacitación y reemplacé los más de 1200 equipos en 20 días sin pérdida de productividad.
   en: Windows XP to Vista upgrade: created a self-configuring, self-updating image for 1200+ new machines, coordinated factory imaging with DELL, developed the training material and replaced all 1200+ systems in 20 days with zero productivity loss.
+
+photos:
+- file: msc-sql-server-2005.jpg
+  alt: Aviso de Microsoft con un buque de MSC cargado de contenedores y el texto sobre SQL Server 2005
+  caption.es: Caso de éxito de Microsoft: la base de datos de misión crítica de MSC pasó a SQL Server 2005 con 99,999 % de disponibilidad. Proyecto en el que participé activamente. © Microsoft.
+  caption.en: Microsoft success story: MSC’s mission-critical database moved to SQL Server 2005 with 99.999% availability. A project I took an active part in. © Microsoft.
+- file: msc-people-ready.jpg
+  alt: Aviso de Microsoft con una terminal de contenedores de noche y la pregunta “Are your people ready to shrink continents?”
+  caption.es: Aviso de Microsoft de la campaña “People Ready”, resultado de un proyecto con MSC en el que participé activamente. © Microsoft.
+  caption.en: Microsoft “People Ready” campaign ad, the result of a project with MSC in which I took an active part. © Microsoft.

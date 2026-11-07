@@ -16,21 +16,26 @@ verify_text.en: Verify on the Microsoft site
 # Cada certificación es un desplegable; "items" son las etiquetas que muestra.
 certs:
 - name: Microsoft Certified Trainer (MCT)
+  badge: MCT(rgb).jpg
   items:
   - Microsoft Certified Trainer
 - name: Microsoft Certified Solutions Expert (MCSE) — Private Cloud
+  badge: MCSE_2013(rgb).jpg
   items:
   - Private Cloud
 - name: Microsoft Certified Solutions Developer (MCSD) 2013
+  badge: MCSD_2013(rgb).jpg
   items:
   - Web Applications
 - name: Microsoft Certified Solutions Associate (MCSA)
+  badge: MCSA(rgb).jpg
   items:
   - Windows Server 2008
   - Windows 7
   - Windows Server 2012
   - Windows 8
 - name: Microsoft Certified IT Professional (MCITP)
+  badge: MCITP(rgb).jpg
   items:
   - Enterprise Support Technician on Windows Vista
   - Enterprise Desktop Support Technician on Windows 7
@@ -38,6 +43,7 @@ certs:
   - Enterprise Messaging Administrator on Exchange 2007
   - Enterprise Desktop Administrator on Windows 7
 - name: Microsoft Certified Technology Specialist (MCTS)
+  badge: MCTS(rgb).jpg
   items:
   - Windows Vista, Configuration
   - Windows Server 2008 Active Directory, Configuration
@@ -52,6 +58,7 @@ certs:
   - Dynamics Retail Management System 2.0 Store Operations
   - Dynamics Retail Management System 2.0 Headquarters
 - name: Microsoft Specialist
+  badge: MS_2013(rgb)_1485.jpg
   items:
   - Programming in HTML5 with JavaScript and CSS3
   - Programming in C#
@@ -67,6 +74,7 @@ certs:
   - Dynamics AX 2012 Financials
   - Dynamics AX 2012 Installation and Configuration
 - name: Microsoft Technology Associate (MTA)
+  badge: MTA(rgb).jpg
   items:
   - Software Testing Fundamentals
   - Networking Fundamentals
@@ -79,33 +87,41 @@ certs:
   - Windows Operating System Fundamentals
   - HTML5 Application Development Fundamentals
 - name: Microsoft Certified Systems Engineer (MCSE)
+  badge: MCSE-RGB.jpg
   items:
   - Windows Server 2003
   - Windows 2000
   - Windows NT 4.0
 - name: MCSE: Messaging
+  badge: MCSEM(rgb)_468_469.jpg
   items:
   - Windows 2000
   - Windows Server 2003
 - name: MCSE: Security
+  badge: MCSES.jpg
   items:
   - Windows 2000
   - Windows Server 2003
 - name: Microsoft Certified Systems Administrator (MCSA)
+  badge: MCSA1(rgb)_440_454.jpg
   items:
   - Windows Server 2003
   - Windows 2000
 - name: MCSA: Messaging
+  badge: MCSAM(rgb)_466_467.jpg
   items:
   - Windows 2000
   - Windows Server 2003
 - name: MCSA: Security
+  badge: MCSAS(rgb)_453.jpg
   items:
   - Windows Server 2003
 - name: Microsoft Certified Database Administrator (MCDBA)
+  badge: MCDBA(rgb)_346.jpg
   items:
   - SQL Server 2000
 - name: Microsoft Certified Solution Developer (MCSD)
+  badge: MCSD(rgb)_448_28.jpg
   items:
   - .NET
   - Visual Studio 6.0
@@ -114,9 +130,11 @@ certs:
   - Windows Architecture I
   - Windows Architecture II
 - name: Microsoft Certified Application Developer (MCAD)
+  badge: MCAD(rgb)_441.jpg
   items:
   - .NET
 - name: Microsoft Certified Desktop Support Technician (MCDST)
+  badge: MCDST(rgb)_472.jpg
   items:
   - Windows XP
 
@@ -212,3 +230,417 @@ other_certs:
 - name: IFRC (Red Cross and Red Crescent)
   items:
   - Little Hearts, Big Feelings - Psychological First Aid for Children (2026)
+
+# Miniaturas de certificados (no se publican los PDF). Las imágenes van en site/assets/certs/.
+gallery_title.es: Mis certificados
+gallery_title.en: My certificates
+gallery_note.es: Miniaturas de algunos certificados, agrupadas por emisor.
+gallery_note.en: Thumbnails of some of my certificates, grouped by issuer.
+gal_microsoft_title.es: Microsoft: Learn, Educator Center, MVA y programas
+gal_microsoft_title.en: Microsoft: Learn, Educator Center, MVA and programs
+gal_microsoft:
+- file: 21st-century-learning-design-course-2-collaboration.webp
+  alt: Certificado: 21st century learning design Course 2 - collaboration
+  caption: 21st century learning design Course 2 - collaboration · Jan 2021
+- file: 21st-century-learning-design-course-3-skilled.webp
+  alt: Certificado: 21st century learning design Course 3 - skilled
+  caption: 21st century learning design Course 3 - skilled · Jan 2021
+- file: 21st-century-learning-design-course-4-knowledge.webp
+  alt: Certificado: 21st century learning design Course 4 - knowledge
+  caption: 21st century learning design Course 4 - knowledge · Jan 2021
+- file: 21st-century-learning-design-course-5-self-regulation.webp
+  alt: Certificado: 21st century learning design Course 5 - self-regulation
+  caption: 21st century learning design Course 5 - self-regulation · Jan 2021
+- file: 21st-century-learning-design-course-6-real-world-problemsolv.webp
+  alt: Certificado: 21st century learning design Course 6 – real-world problemsolving and innovation
+  caption: 21st century learning design Course 6 – real-world problemsolving and innovation · Jan 2021
+- file: 21st-century-learning-design-course-7-use-of-ict-for.webp
+  alt: Certificado: 21st century learning design Course 7 - use of ICT for
+  caption: 21st century learning design Course 7 - use of ICT for · Jan 2021
+- file: 21st-century-learning-design-course-8-embedding-21cld-in.webp
+  alt: Certificado: 21st century learning design Course 8 - embedding 21CLD in
+  caption: 21st century learning design Course 8 - embedding 21CLD in · Jan 2021
+- file: 21st-century-learning-design-course1-introducing-21cld.webp
+  alt: Certificado: 21st century learning design Course1 - introducing 21CLD
+  caption: 21st century learning design Course1 - introducing 21CLD · Jan 2021
+- file: 21st-century-learning-design.webp
+  alt: Certificado: 21st century learning design
+  caption: 21st century learning design · Jan 2021
+- file: achievements-certified-microsoft-innovative-educator.webp
+  alt: Certificado: Certified Microsoft Innovative Educator
+  caption: Certified Microsoft Innovative Educator · Jan 2021
+- file: achievements-develop-critical-thinking-skills-with-the-21cld.webp
+  alt: Certificado: Develop critical thinking skills with the 21CLD knowledge construction dimension
+  caption: Develop critical thinking skills with the 21CLD knowledge construction dimension · Jan 2021
+- file: achievements-improve-communication-skills-with-the-21cld-ski.webp
+  alt: Certificado: Improve communication skills with the 21CLD skilled communication dimension
+  caption: Improve communication skills with the 21CLD skilled communication dimension · Jan 2021
+- file: achievements-innovate-learning-with-the-21cld-real-world-pro.webp
+  alt: Certificado: Innovate learning with the 21CLD real-world problem solving and innovation dimension
+  caption: Innovate learning with the 21CLD real-world problem solving and innovation dimension · Jan 2021
+- file: achievements-practice-collaborative-skills-with-the-21cld-co.webp
+  alt: Certificado: Practice collaborative skills with the 21CLD collaboration dimension
+  caption: Practice collaborative skills with the 21CLD collaboration dimension · Jan 2021
+- file: achievements-transform-learning-with-21st-century-learning-d.webp
+  alt: Certificado: Transform learning with 21st century learning design
+  caption: Transform learning with 21st century learning design · Jan 2021
+- file: certified-microsoft-innovative-educator.webp
+  alt: Certificado: Certified Microsoft Innovative Educator
+  caption: Certified Microsoft Innovative Educator · Jan 2021
+- file: achievements-deliver-mail-to-mailboxes-outside-microsoft-365.webp
+  alt: Certificado: Deliver mail to mailboxes outside Microsoft 365 by using connectors
+  caption: Deliver mail to mailboxes outside Microsoft 365 by using connectors · Dec 2020
+- file: achievements-manage-microsoft-365-messaging-organizational-s.webp
+  alt: Certificado: Manage Microsoft 365 messaging organizational settings and architecture
+  caption: Manage Microsoft 365 messaging organizational settings and architecture · Dec 2020
+- file: achievements-manage-compliance-in-microsoft-365-and-exchange.webp
+  alt: Certificado: Manage compliance in Microsoft 365 and Exchange Online
+  caption: Manage compliance in Microsoft 365 and Exchange Online · Dec 2020
+- file: achievements-manage-mail-flow-in-microsoft-365-messaging.webp
+  alt: Certificado: Manage mail flow in Microsoft 365 messaging
+  caption: Manage mail flow in Microsoft 365 messaging · Dec 2020
+- file: achievements-manage-message-hygiene-using-exchange-online-an.webp
+  alt: Certificado: Manage message hygiene using Exchange Online and Microsoft Defender for Office 365
+  caption: Manage message hygiene using Exchange Online and Microsoft Defender for Office 365 · Dec 2020
+- file: achievements-manage-mobile-devices-in-microsoft-365-and-exch.webp
+  alt: Certificado: Manage mobile devices in Microsoft 365 and Exchange Online
+  caption: Manage mobile devices in Microsoft 365 and Exchange Online · Dec 2020
+- file: achievements-manage-public-folders-in-hybrid-and-cloud-enter.webp
+  alt: Certificado: Manage public folders in hybrid and cloud enterprise environments
+  caption: Manage public folders in hybrid and cloud enterprise environments · Dec 2020
+- file: achievements-manage-recipient-resources-in-exchange-online.webp
+  alt: Certificado: Manage recipient resources in Exchange Online
+  caption: Manage recipient resources in Exchange Online · Dec 2020
+- file: achievements-manage-role-based-permissions-in-microsoft-365-.webp
+  alt: Certificado: Manage role-based-permissions in Microsoft 365 Messaging
+  caption: Manage role-based-permissions in Microsoft 365 Messaging · Dec 2020
+- file: achievements-plan-a-microsoft-365-messaging-hybrid-configura.webp
+  alt: Certificado: Plan a Microsoft 365 Messaging hybrid configuration and migration
+  caption: Plan a Microsoft 365 Messaging hybrid configuration and migration · Dec 2020
+- file: achievements-plan-and-implement-a-hybrid-environment.webp
+  alt: Certificado: Plan and implement a hybrid environment
+  caption: Plan and implement a hybrid environment · Dec 2020
+- file: achievements-plan-and-implement-migration-to-exchange-online.webp
+  alt: Certificado: Plan and implement migration to Exchange Online
+  caption: Plan and implement migration to Exchange Online · Dec 2020
+- file: achievements-plan-and-manage-client-access-with-exchange-onl.webp
+  alt: Certificado: Plan and manage client access with Exchange Online
+  caption: Plan and manage client access with Exchange Online · Dec 2020
+- file: achievements-plan-and-manage-organizational-settings-with-ex.webp
+  alt: Certificado: Plan and manage organizational settings with Exchange Online
+  caption: Plan and manage organizational settings with Exchange Online · Dec 2020
+- file: achievements-secure-the-microsoft-365-messaging.webp
+  alt: Certificado: Secure the Microsoft 365 Messaging
+  caption: Secure the Microsoft 365 Messaging · Dec 2020
+- file: achievements-troubleshoot-mail-flow-with-exchange-online.webp
+  alt: Certificado: Troubleshoot mail flow with Exchange Online
+  caption: Troubleshoot mail flow with Exchange Online · Dec 2020
+- file: microsoft-dat204x-certificate-edx.webp
+  alt: Certificado: Microsoft DAT204x Certificate   edX
+  caption: Microsoft DAT204x Certificate   edX · Sep 2016
+- file: microsoft-dat101x-certificate-edx.webp
+  alt: Certificado: Microsoft DAT101x Certificate   edX
+  caption: Microsoft DAT101x Certificate   edX · Aug 2016
+- file: microsoft-dat201x-certificate-edx.webp
+  alt: Certificado: Microsoft DAT201x Certificate   edX
+  caption: Microsoft DAT201x Certificate   edX · Aug 2016
+- file: microsoft-dat203.webp
+  alt: Certificado: Microsoft DAT203
+  caption: Microsoft DAT203 · Aug 2016
+- file: microsoft-dat206x-certificate-edx.webp
+  alt: Certificado: Microsoft DAT206x Certificate   edX
+  caption: Microsoft DAT206x Certificate   edX · Aug 2016
+- file: mcsd-web.webp
+  alt: Certificado: MCSD-web
+  caption: MCSD-web · May 2014
+- file: ts-html5-css3-specialist.webp
+  alt: Certificado: TS HTML5-CSS3 Specialist
+  caption: TS HTML5-CSS3 Specialist · May 2014
+- file: mcp.webp
+  alt: Certificado: MCP
+  caption: MCP · Apr 2014
+- file: mct-cert-mariano-cosentino.webp
+  alt: Certificado: MCT cert Mariano Cosentino
+  caption: MCT cert Mariano Cosentino
+
+gal_att_title.es: AT&T, Harvard ManageMentor y Skillsoft
+gal_att_title.en: AT&T, Harvard ManageMentor and Skillsoft
+gal_att:
+- file: internet-speeds-education.webp
+  alt: Certificado: Internet Speeds Education
+  caption: Internet Speeds Education · Dec 2020
+- file: att-emergency-prep-training-2020.webp
+  alt: Certificado: ATT Emergency Prep Training 2020
+  caption: ATT Emergency Prep Training 2020 · Jan 2020
+- file: algorithms-and-machine-learning.webp
+  alt: Certificado: Algorithms and Machine Learning
+  caption: Algorithms and Machine Learning · Oct 2019
+- file: big-data-exploring-data.webp
+  alt: Certificado: BIG DATA - EXPLORING DATA
+  caption: BIG DATA - EXPLORING DATA · Oct 2019
+- file: data-cleaning-and-feature-selection.webp
+  alt: Certificado: Data Cleaning and Feature Selection
+  caption: Data Cleaning and Feature Selection · Oct 2019
+- file: machine-learning-a-refresher.webp
+  alt: Certificado: Machine Learning – A Refresher
+  caption: Machine Learning – A Refresher · Oct 2019
+- file: global-code-of-business-conduct-2017.webp
+  alt: Certificado: Global Code of Business Conduct 2017
+  caption: Global Code of Business Conduct 2017 · Mar 2017
+- file: motivating-employees.webp
+  alt: Certificado: Motivating Employees
+  caption: Motivating Employees · Feb 2017
+- file: overcoming-challenges-when-managing-experts.webp
+  alt: Certificado: Overcoming Challenges When Managing Experts
+  caption: Overcoming Challenges When Managing Experts · Jan 2017
+- file: strategies-for-transitioning-to-technical-management.webp
+  alt: Certificado: Strategies for Transitioning to Technical Management
+  caption: Strategies for Transitioning to Technical Management · Jan 2017
+- file: transitioning-from-technical-professional-to-management.webp
+  alt: Certificado: Transitioning from Technical Professional to Management
+  caption: Transitioning from Technical Professional to Management · Jan 2017
+- file: effective-team-communication-team-02-a04-bs-enus.webp
+  alt: Certificado: Effective Team Communication - team 02 a04 bs enus
+  caption: Effective Team Communication - team 02 a04 bs enus · Dec 2016
+- file: leadership-essentials-leading-change.webp
+  alt: Certificado: Leadership Essentials Leading Change
+  caption: Leadership Essentials Leading Change · Dec 2016
+- file: emergency-perpareness.webp
+  alt: Certificado: emergency perpareness
+  caption: emergency perpareness · Oct 2016
+- file: facilitating-collaborative-processes.webp
+  alt: Certificado: Facilitating Collaborative Processes
+  caption: Facilitating Collaborative Processes · Aug 2016
+- file: managing-internal-dynamics-in-a-cross-functional-team.webp
+  alt: Certificado: Managing Internal Dynamics in a Cross-functional Team
+  caption: Managing Internal Dynamics in a Cross-functional Team · Aug 2016
+- file: setting-and-managing-priorities-within-the-organization-comm.webp
+  alt: Certificado: Setting and Managing Priorities within the Organization Communication
+  caption: Setting and Managing Priorities within the Organization Communication · Aug 2016
+- file: business-plan-development.webp
+  alt: Certificado: BUSINESS PLAN DEVELOPMENT
+  caption: BUSINESS PLAN DEVELOPMENT · Jul 2016
+- file: business-execution-monitoring-and-evaluating-initiatives.webp
+  alt: Certificado: Business Execution Monitoring and Evaluating Initiatives
+  caption: Business Execution Monitoring and Evaluating Initiatives · Jul 2016
+- file: managing-technical-professionals.webp
+  alt: Certificado: Managing Technical Professionals
+  caption: Managing Technical Professionals · Jul 2016
+- file: technology-delivery-platform-introduction.webp
+  alt: Certificado: Technology Delivery Platform Introduction
+  caption: Technology Delivery Platform Introduction · Jul 2016
+- file: world-class-project-governance-pmi-pdu-1109-aepmpg.webp
+  alt: Certificado: World Class Project Governance PMI PDU 1109-AEPMPG
+  caption: World Class Project Governance PMI PDU 1109-AEPMPG · Jul 2016
+- file: budgeting.webp
+  alt: Certificado: budgeting
+  caption: budgeting · Jul 2016
+- file: innovation-implementation.webp
+  alt: Certificado: innovation implementation
+  caption: innovation implementation · Jul 2016
+- file: leading-people.webp
+  alt: Certificado: leading people
+  caption: leading people · Jul 2016
+- file: team-creation.webp
+  alt: Certificado: team creation
+  caption: team creation · Jul 2016
+- file: writing-skills.webp
+  alt: Certificado: writing skills
+  caption: writing skills · Jul 2016
+- file: agile-application-change-management-process.webp
+  alt: Certificado: Agile Application Change Management Process
+  caption: Agile Application Change Management Process · Jun 2016
+- file: agile-ceremonies-and-outputs.webp
+  alt: Certificado: Agile Ceremonies and Outputs
+  caption: Agile Ceremonies and Outputs · Jun 2016
+- file: agile-and-waterfall-blended-initiatives-2.webp
+  alt: Certificado: Agile and Waterfall Blended Initiatives
+  caption: Agile and Waterfall Blended Initiatives · Jun 2016
+- file: negotiating.webp
+  alt: Certificado: negotiating
+  caption: negotiating · Jun 2016
+- file: presentation-skills.webp
+  alt: Certificado: presentation skills
+  caption: presentation skills · Jun 2016
+- file: cloud-computing-fundamentals.webp
+  alt: Certificado: Cloud Computing Fundamentals
+  caption: Cloud Computing Fundamentals · May 2016
+- file: cloud-governance.webp
+  alt: Certificado: Cloud Governance
+  caption: Cloud Governance · May 2016
+- file: cloud-resources.webp
+  alt: Certificado: Cloud Resources
+  caption: Cloud Resources · May 2016
+- file: cloud-services-and-offerings.webp
+  alt: Certificado: Cloud Services and Offerings
+  caption: Cloud Services and Offerings · May 2016
+- file: dev-of-cloud-apps-and-services-no-name.webp
+  alt: Certificado: Dev of Cloud Apps and Services  no name
+  caption: Dev of Cloud Apps and Services  no name · May 2016
+- file: drivers-for-cloud-adoption.webp
+  alt: Certificado: Drivers for Cloud Adoption
+  caption: Drivers for Cloud Adoption · May 2016
+- file: sfcoe-phase-1-assessment.webp
+  alt: Certificado: SFCoE Phase 1 Assessment
+  caption: SFCoE Phase 1 Assessment · May 2016
+- file: tu-agile-in-it.webp
+  alt: Certificado: TU - AGILE IN IT
+  caption: TU - AGILE IN IT · May 2016
+- file: finance-essentials.webp
+  alt: Certificado: finance essentials
+  caption: finance essentials · May 2016
+- file: mobile-first-overview-for-it.webp
+  alt: Certificado: mobile first - overview for it
+  caption: mobile first - overview for it · May 2016
+- file: aspr-on-the-egrc-platform.webp
+  alt: Certificado: ASPR on the eGRC Platform
+  caption: ASPR on the eGRC Platform · Apr 2016
+- file: cost-management-reports.webp
+  alt: Certificado: Cost Management Reports
+  caption: Cost Management Reports · Nov 2008
+- file: difficult-interactions.webp
+  alt: Certificado: difficult interactions
+  caption: difficult interactions
+- file: global-collaboration-1.webp
+  alt: Certificado: global collaboration
+  caption: global collaboration
+- file: innovation-and-creativity.webp
+  alt: Certificado: innovation and creativity
+  caption: innovation and creativity
+- file: managing-your-boss-1.webp
+  alt: Certificado: managing your boss
+  caption: managing your boss
+- file: strategy-planning-and-execution.webp
+  alt: Certificado: strategy planning and execution
+  caption: strategy planning and execution
+
+gal_linkedin_title.es: LinkedIn Learning
+gal_linkedin_title.en: LinkedIn Learning
+gal_linkedin:
+- file: certificateofcompletion-deploying-exchange-server-2019.webp
+  alt: Certificado: Deploying Exchange Server 2019
+  caption: Deploying Exchange Server 2019 · Jan 2021
+- file: certificateofcompletion-exchange-2016-coexistence-hybrid-sce.webp
+  alt: Certificado: Exchange 2016 Coexistence Hybrid Scenarios Migration and Federation
+  caption: Exchange 2016 Coexistence Hybrid Scenarios Migration and Federation · Jan 2021
+- file: certificateofcompletion-exchange-2016-compliance-archiving-e.webp
+  alt: Certificado: Exchange 2016 Compliance Archiving eDiscovery and Auditing
+  caption: Exchange 2016 Compliance Archiving eDiscovery and Auditing · Jan 2021
+- file: certificateofcompletion-microsoft-cloud-fundamentals-exchang.webp
+  alt: Certificado: Microsoft Cloud Fundamentals Exchange Online and Security
+  caption: Microsoft Cloud Fundamentals Exchange Online and Security · Jan 2021
+- file: certificateofcompletion-microsoft-exchange-server-2019-admin.webp
+  alt: Certificado: Microsoft Exchange Server 2019 Administration
+  caption: Microsoft Exchange Server 2019 Administration · Jan 2021
+- file: certificateofcompletion-flipping-the-classroom.webp
+  alt: Certificado: Flipping the Classroom
+  caption: Flipping the Classroom · Dec 2020
+- file: certificateofcompletion-foundations-of-learning-management-s.webp
+  alt: Certificado: Foundations of Learning Management Systems LMS
+  caption: Foundations of Learning Management Systems LMS · Dec 2020
+- file: certificateofcompletion-learning-google-classroom-2016.webp
+  alt: Certificado: Learning Google Classroom 2016
+  caption: Learning Google Classroom 2016 · Dec 2020
+- file: certificateofcompletion-learning-management-systems-lms-quic.webp
+  alt: Certificado: Learning Management Systems LMS Quick Start
+  caption: Learning Management Systems LMS Quick Start · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-4.webp
+  alt: Certificado: Learning Moodle 3.4
+  caption: Learning Moodle 3.4 · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-5.webp
+  alt: Certificado: Learning Moodle 3.5
+  caption: Learning Moodle 3.5 · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-6.webp
+  alt: Certificado: Learning Moodle 3.6
+  caption: Learning Moodle 3.6 · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-7.webp
+  alt: Certificado: Learning Moodle 3.7
+  caption: Learning Moodle 3.7 · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-8.webp
+  alt: Certificado: Learning Moodle 3.8
+  caption: Learning Moodle 3.8 · Dec 2020
+- file: certificateofcompletion-learning-moodle-3-9.webp
+  alt: Certificado: Learning Moodle 3.9
+  caption: Learning Moodle 3.9 · Dec 2020
+- file: certificateofcompletion-learning-scorm-and-tin-can-api.webp
+  alt: Certificado: Learning SCORM and Tin Can API
+  caption: Learning SCORM and Tin Can API · Dec 2020
+- file: certificateofcompletion-moodle-3-2-essential-training.webp
+  alt: Certificado: Moodle 3.2 Essential Training
+  caption: Moodle 3.2 Essential Training · Dec 2020
+- file: certificateofcompletion-implementing-a-hybrid-and-secure-mic.webp
+  alt: Certificado: Implementing a Hybrid and Secure Microsoft Messaging Platform
+  caption: Implementing a Hybrid and Secure Microsoft Messaging Platform · Oct 2020
+- file: certificateofcompletion-planning-and-configuring-a-microsoft.webp
+  alt: Certificado: Planning and Configuring a Microsoft Messaging Platform
+  caption: Planning and Configuring a Microsoft Messaging Platform · Oct 2020
+- file: certificateofcompletion-prepare-for-the-microsoft-365-certif.webp
+  alt: Certificado: Prepare for the Microsoft 365 Certified Messaging Administrator Associate exam MS203
+  caption: Prepare for the Microsoft 365 Certified Messaging Administrator Associate exam MS203 · Oct 2020
+- file: certificateofcompletion-data-science-analytics-career-paths-.webp
+  alt: Certificado: Data Science  Analytics Career Paths  Certifications First Steps
+  caption: Data Science  Analytics Career Paths  Certifications First Steps · Aug 2019
+
+gal_edx_title.es: edX y Coursera
+gal_edx_title.en: edX and Coursera
+gal_edx:
+- file: coursera-cy5v8swf6365.webp
+  alt: Certificado: Coursera CY5V8SWF6365
+  caption: Coursera CY5V8SWF6365 · Oct 2019
+- file: columbiax-ds101x-certificate-edx.webp
+  alt: Certificado: ColumbiaX DS101X Certificate   edX
+  caption: ColumbiaX DS101X Certificate   edX · Mar 2017
+- file: cyber101x-certificate.webp
+  alt: Certificado: Cyber101x-certificate
+  caption: Cyber101x-certificate · Jul 2015
+
+gal_humanitarian_title.es: OPS, FAO y Cruz Roja (IFRC)
+gal_humanitarian_title.en: PAHO, FAO and Red Cross (IFRC)
+gal_humanitarian:
+- file: intervenciones-de-salud-digital-centrada-en-los-jovenes-cert.webp
+  alt: Certificado: Intervenciones de salud digital centrada en los jovenes-Certificado del curso 9338996
+  caption: Intervenciones de salud digital centrada en los jovenes-Certificado del curso 9338996 · Aug 2026
+- file: psychological-first-aid-for-all-an-introduction.webp
+  alt: Certificado: Psychological First Aid for all - An introduction!
+  caption: Psychological First Aid for all - An introduction! · Aug 2026
+- file: autocuidado-para-personal-en-primera-linea-de-respuesta-en-e.webp
+  alt: Certificado: Autocuidado para personal en primera linea de respuesta en emergencias-Certificado del Curso 8976899
+  caption: Autocuidado para personal en primera linea de respuesta en emergencias-Certificado del Curso 8976899 · Jul 2026
+- file: proteccion-y-promocion-de-los-derechos-humanos-en-la-respues.webp
+  alt: Certificado: Proteccion y promocion de los derechos humanos en la respuesta en salud mental y apoyo psicosocial en emergencias-Certificado del Curso 8988972
+  caption: Proteccion y promocion de los derechos humanos en la respuesta en salud mental y apoyo psicosocial en emergencias-Certificado del Curso 8988972 · Jul 2026
+- file: developing-a-learning-agenda-to-support-emergency-and-resili.webp
+  alt: Certificado: Developing a learning agenda to support emergency and resilience programming
+  caption: Developing a learning agenda to support emergency and resilience programming
+- file: directrices-voluntarias-sobre-la-igualdad-de-g-nero-y-el-emp.webp
+  alt: Certificado: Directrices voluntarias sobre la igualdad de género y el empoderamiento de las mujeres y las niñas en el contexto de la seguridad alimentaria y la nutrición
+  caption: Directrices voluntarias sobre la igualdad de género y el empoderamiento de las mujeres y las niñas en el contexto de la seguridad alimentaria y la nutrición
+- file: e-learning-methodologies-and-good-practices-2206169777mc.webp
+  alt: Certificado: E-learning methodologies and good practices
+  caption: E-learning methodologies and good practices
+- file: stay-safe-level-1-fundamentals-spanish.webp
+  alt: Certificado: Stay Safe - Level 1- Fundamentals - Spanish
+  caption: Stay Safe - Level 1- Fundamentals - Spanish
+- file: stay-safe-level-2-personal-and-volunteer-security-in-emergen.webp
+  alt: Certificado: Stay Safe - Level 2- Personal and Volunteer Security in Emergencies!
+  caption: Stay Safe - Level 2- Personal and Volunteer Security in Emergencies!
+
+gal_other_title.es: Otros
+gal_other_title.en: Other
+gal_other:
+- file: mariano-cosentino-2020-04-15.webp
+  alt: Certificado: Mariano Cosentino - 2020-04-15
+  caption: Mariano Cosentino - 2020-04-15 · Apr 2020
+- file: certificado-periodismo-y-comunicacion.webp
+  alt: Certificado: Certificado Periodismo y comunicacion
+  caption: Certificado Periodismo y comunicacion
+- file: certificado-ciberseguridad.webp
+  alt: Certificado: Certificado Ciberseguridad
+  caption: Certificado Ciberseguridad
+- file: oktobertech.webp
+  alt: Certificado: OktoberTech
+  caption: OktoberTech
+- file: ub-capsulas-capacitacion.webp
+  alt: Certificado: UB Capsulas Capacitacion
+  caption: UB Capsulas Capacitacion
+

@@ -63,6 +63,10 @@ QUÉ HACER EN LOS CASOS COMUNES
 * Agregar una creación (repo, diseño 3D, guía): copiá un archivo de content/creations/,
   ponele nombre nuevo (24-mi-diseno.txt) y editalo. "kind" es software, 3d o guide
   y define el grupo y el ícono en la página Proyectos. Los enlaces van en "links:".
+  Para ponerle foto a una creación: copiá la imagen a site/assets/projects/ y agregá
+  "image: nombre.jpg" (y "image_alt.es/.en:" con una descripción corta). Se muestra arriba
+  de la página y como miniatura en la tarjeta de Proyectos. Para más fotos, un bloque
+  "gallery:" como el de "photos:" de content/jobs/01-att.txt (con la carpeta assets/projects/).
   Si varias piezas parecidas van juntas, listalas en "items:" dentro de una sola creación.
 * Agregar una entrada al blog: copiá un archivo de content/blog/ y ponele de nombre
   la dirección que querés (por ejemplo mi-viaje.txt: la página será /blog/mi-viaje.html).
@@ -78,6 +82,10 @@ QUÉ HACER EN LOS CASOS COMUNES
   a unos 1000 px de ancho). Dos o más fotos seguidas se muestran juntas, como galería.
   Si un párrafo empieza con algo como "nota:" (una palabra en minúsculas y dos puntos),
   escribí una barra invertida delante (\nota: ...) para que no se lo tome por un campo.
+* Agregar un certificado con miniatura: guardá la imagen en site/assets/certs/ y sumá un ítem
+  (file, alt, caption) a la lista "gal_..." de certifications.txt o a "certs_gallery:" de scout.txt.
+  Antes de publicar una imagen, mirá que no muestre DNI, CUIL, direcciones ni códigos de acceso.
+  Las insignias de las certificaciones Microsoft se asignan con "badge:" (archivo de assets/certifications/).
 * Quitar algo: borrá el ítem completo (sus líneas "- ..." y las sangradas).
 * Agregar una foto a un trabajo: copiá la foto a site/assets/photos/ (achicala antes,
   unos 1200 px de ancho) y agregá un bloque "photos:" como el de 01-att.txt.

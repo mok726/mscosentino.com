@@ -33,8 +33,11 @@ since_title.en: Since 2015
 timeline:
 - year.es: Hoy
   year.en: Today
-  es: Area Manager, Information MGT en AT&T y profesor en la Universidad de Belgrano. Estudio inteligencia artificial: Claude Code in Action y AI Product Security.
-  en: Area Manager, Information MGT at AT&T and professor at Universidad de Belgrano. Studying artificial intelligence: Claude Code in Action and AI Product Security.
+  es: Area Manager, Information MGT en AT&T y profesor titular en la Universidad de Belgrano. Estudio inteligencia artificial: Claude Code in Action y AI Product Security.
+  en: Area Manager, Information MGT at AT&T and full professor at Universidad de Belgrano. Studying artificial intelligence: Claude Code in Action and AI Product Security.
+- year: Sep 2026
+  es: Recibo la Insignia de Madera en Programa (Lobatos y Lobeznas) y empiezo a desempeñarme como Formador Scout.
+  en: I receive the Wood Badge in Program (Cub Scouts) and begin serving as a Scout trainer.
 - year: 2026
   es: El 1 de enero termina mi etapa como MCT independiente, que empezó en 1999.
   en: On 1 January my independent MCT career, which began in 1999, comes to an end.
@@ -45,8 +48,8 @@ timeline:
   es: AT&T Global Volunteer Award, en voluntariado y servicios a la comunidad.
   en: AT&T Global Volunteer Award, for volunteering and community services.
 - year: 2021
-  es: Profesor en la Universidad de Belgrano (abril) y Area Manager, Information MGT en AT&T (agosto).
-  en: Professor at Universidad de Belgrano (April) and Area Manager, Information MGT at AT&T (August).
+  es: Profesor titular en la Universidad de Belgrano (abril) y Area Manager, Information MGT en AT&T (agosto).
+  en: Full professor at Universidad de Belgrano (April) and Area Manager, Information MGT at AT&T (August).
 - year: 2021
   es: Paso a ser scout y asistente de liderazgo en la manada “Lobos Audaces”, donde soy Kotick.
   en: I become a scout and leadership assistant in the “Lobos Audaces” cub pack, where I am Kotick.

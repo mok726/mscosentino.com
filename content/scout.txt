@@ -7,12 +7,16 @@ desc.en: Scout volunteering.
 lead.es: Voluntario en la Comunidad Scout-Guía “San Pablo” (grupo 521, distrito 02, zona 15), Scouts de Argentina.
 lead.en: Volunteering with the Scout-Guía “San Pablo” community (group 521, district 02, zone 15), Scouts de Argentina.
 
-intro.es: Soy educador asistente de manada en la manada “Lobos Audaces”, donde mi nombre de caza es **Kotick**. Empecé como padre ayudante en 2018 y desde octubre de 2021 soy Educador scout.
-intro.en: I am an assistant in the “Lobos Audaces” cub pack, where my hunting name is **Kotick**. I started as a parent helper in 2018 and have been a scout leader since October 2021.
+intro.es: Soy educador asistente de manada en la manada “Lobos Audaces”, donde mi nombre de caza es **Kotick**. Empecé como padre ayudante en 2018 y desde octubre de 2021 soy Educador scout. En septiembre de 2026 recibí la **Insignia de Madera** en Programa (Lobatos y Lobeznas) y empecé a desempeñarme como **Formador Scout**.
+intro.en: I am an assistant in the “Lobos Audaces” cub pack, where my hunting name is **Kotick**. I started as a parent helper in 2018 and have been a scout leader since October 2021. In September 2026 I received the **Wood Badge** in Program (Cub Scouts) and began serving as a **Scout trainer**.
 
 path_title.es: Recorrido
 path_title.en: Path
 path:
+- title.es: Formador Scout
+  title.en: Scout trainer
+  period.es: Sep 2026 – actualidad
+  period.en: Sep 2026 – present
 - title.es: Scout — asistente de liderazgo, manada “Lobos Audaces”
   title.en: Scout — leadership assistant, “Lobos Audaces” pack
   period.es: Oct 2021 – actualidad
@@ -24,9 +28,406 @@ path:
 recognitions_title.es: Reconocimientos
 recognitions_title.en: Recognitions
 recognitions:
+- es: **Insignia de Madera** (Wood Badge) en Programa — Lobatos y Lobeznas, septiembre de 2026
+  en: **Wood Badge** in Program — Cub Scouts (Lobatos y Lobeznas), September 2026
 - es: AT&T Believes Impact Award — Community Leader (2023, 2024 y 2025); en 2023 también Voluntario del Año
   en: AT&T Believes Impact Award — Community Leader (2023, 2024 and 2025); Volunteer of the Year in 2023
 - AT&T Global Volunteer Award (2022)
+- es: **Embajador JOTA-JOTI 2026** (reconocimiento válido hasta octubre de 2027); participé en JOTA-JOTI 2024, 2025 y 2026 (en 2026 con 12 insignias de desafío)
+  en: **JOTA-JOTI Ambassador 2026** (recognition valid until October 2027); I took part in JOTA-JOTI 2024, 2025 and 2026 (12 challenge badges in 2026)
+
+courses_title.es: Cursos y certificados scout
+courses_title.en: Scout courses and certificates
+courses_note.es: Cursos completados en la plataforma de aprendizaje del Movimiento Scout Mundial (World Scouting LMS).
+courses_note.en: Courses completed on the World Scouting learning platform (World Scouting LMS).
+courses:
+- JOTA-JOTI Ambassador 2026, reconocimiento (Oct 2026, válido hasta Oct 2027)
+- Induction to World Scouting support for NSO leadership (Sep 2026)
+- JOTA-JOTI Ambassador Course (2025) (Sep 2026)
+- JOTA-JOTI Essentials Course (2025) (Sep 2026)
+- Task Force Essential Training (Sep 2026)
+- The 2025 Academy introduction to safeguarding (Sep 2026)
+- Champions to prevent GBV - Series 1 (Aug 2026)
+- Introduction to the Adult in Scouting Life Cycle (Jul 2026)
+- Liderazgo espiritual en el Movimiento Scout (Jul 2026)
+- World Scouting Gender Equality e-learning (Jul 2026)
+- SfH 2: Safe from Harm Advanced Learning for WOSM Volunteers and Staff (Oct 2025)
+- Data Privacy and Data Protection (May 2025)
+- Safe from Harm at the 9th Africa Scout Jamboree (May 2025)
+- Scouts for SDGs and the Better World Framework (May 2025)
+- SfH 2b Safe from Harm Procedures for WOSM Staff and Volunteers (May 2025)
+- SfH 3: Being Safe Online (May 2025)
+- SfH 3: Estar seguro en línea (May 2025)
+- SfH 3B: Being Safe Online for Adults in Scouting (May 2025)
+- SfH 3B: Estar seguro en línea para adultos en el escultismo (May 2025)
+- World Scouting Projects Essentials (May 2025)
+- World Scouting Projects for Co-Leads (May 2025)
+- Youth and Peacebuilding: Being an advocate for Peace (May 2025)
+- IAR-MS-EN: Using the Scout Brand (Aug 2024)
+- Adults in Scouting Life Cycle - The Life of Alex (Jul 2024)
+- Growing Together (Understanding the growth context) (Jul 2024)
+- IAR-AM-EN: Overview of Adults in Scouting (Jul 2024)
+- IAR-EV-ES: Organización de Eventos Nacionales para Jóvenes (Jul 2024)
+- IAR-PN-NP: Formulación de Políticas Nacionales / Formulation of National Policies (Jul 2024)
+- IAR-PV-ES: Presentaciones Virtuales Efectivas (Jul 2024)
+- Insight into Wood Badge Framework (Jul 2024)
+- Introduction to the Adults in Scouting Life Cycle (Jul 2024)
+- Introduction to the Scout Method (Jul 2024)
+- Job Description for Adults in Scouting (Jul 2024)
+- Jota-Joti Influencers E-learning Course (Jul 2024)
+- Management of volunteers in humanitarian crisis (Jul 2024)
+- Reviewing your Youth Programme with GPS (Jul 2024)
+- Safe from Harm at the 43rd World Scout Conference (Jul 2024)
+- Safe from Harm for first-responders in Humanitarian Action (Jul 2024)
+- SfH 1: Safe from Harm Essential Learnings (Jul 2024)
+- SfH 2: Safe from Harm Advanced learnings for WOSM Volunteers and Staff (Jul 2024)
+- SfH 3b: Be Safe Online for Adults in Scouting (Jul 2024)
+- SfH 4: Safe from Harm during online events (Jul 2024)
+- SfH 4A: Safe from Harm at the 43rd World Scout Conference (Jul 2024)
+- SfH B: Listening Ear course (EN) (Jul 2024)
+- V.I.P. 2 - Scouting Basics (Jul 2024)
+- V.I.P. 3 - Volunteer Working Surrounding (Jul 2024)
+- V.I.P. 4 - The Educational Purpose of Scouting (Jul 2024)
+- V.I.P. 5 - Ongoing Volunteer Support (Jul 2024)
+- V.I.P.1 - Volunteering (Jul 2024)
+- A Journey to Growth (Jun 2024)
+- Blended Learning (Jun 2024)
+- Explorando la puntuación, la evidencia y las No Conformidades Mayores de GSAT (Jun 2024)
+- Explorando lo invisible: desarrollo espiritual en el Movimiento Scout (Jun 2024)
+- IAR-MS-ES: Uso de la Marca Scout (Jun 2024)
+- Inducción a los ODS y el Marco Better World para consultores (Jun 2024)
+- Inducción de Asociaciones para Consultores (Jun 2024)
+- Introducción a la Acción Humanitaria (Jun 2024)
+- Introducción a las habilidades de consultoría (Jun 2024)
+- Introduction to the Scout Method - ES (Introducción al Método Scout) (Jun 2024)
+- Online YLTC 2024 (Jun 2024)
+- PJ-06: Animación territorial del Programa de Jóvenes (Jun 2024)
+- Revise su programa para jóvenes con GPS (Jun 2024)
+- Scouts of the World Award (Jun 2024)
+- Scouts por los ODS y el Marco Mundo Mejor (Jun 2024)
+- SfH 1: Aprendizajes fundamentales de A salvo del peligro (Jun 2024)
+- SfH 2: Formación avanzada sobre A Salvo del Peligro para voluntarios, voluntarias y personal (Jun 2024)
+- SfH 2b: Procedimientos para el personal y los voluntarios de la OMMS A Salvo del Peligro (Jun 2024)
+- SfH 4: Curso A Salvo del Peligro durante Eventos en línea (Jun 2024)
+- SfH B: Curso para Listening Ears (ES) (Jun 2024)
+- Social Impact Studies - Introductory Course (Jun 2024)
+- Software training: Smartcat (Jun 2024)
+- Sustainability E-learning (Jun 2024)
+- Tracking Membership Growth (Jun 2024)
+- Activating the Earth Tribe Initiative in your Community (May 2024)
+- Ciclo de vida de los Adultos en el Movimiento Scout - La vida de Alex (May 2024)
+- IAR-AM-ES: Generalidades de Adultos en el Movimiento Scout (May 2024)
+- IAR-DP-ES: Diálogo por la Paz (May 2024)
+- IAR-DS-ES: Desarrollo Sostenible (May 2024)
+- IAR-RP-ES: Políticas Mundiales y de la Región Interamericana (May 2024)
+- IAR-IG-GE: Igualdad de Género en Interamérica / Gender Equality in Interamerica (May 2024)
+- Messengers of Peace and Scouts Platforms (May 2024)
+
+courses_ar_title.es: Formación en Scouts de Argentina
+courses_ar_title.en: Training with Scouts de Argentina
+courses_ar_note.es: Cursos, talleres y capacitaciones de la asociación (Mi Rincón Scout, zonas 8 y 15, y áreas nacionales).
+courses_ar_note.en: Courses, workshops and training from the association (Mi Rincón Scout, zones 8 and 15, and national areas). Mostly in Spanish.
+courses_ar:
+- Rol del Educador — Scouts de Argentina (nov–dic 2021)
+- Programa de Jóvenes 1, rama Lobatos y Lobeznas — Zona 8 (jun–jul 2022)
+- Primeros Auxilios — Zona 8 (ago 2022)
+- Programa de Jóvenes 2, rama Lobatos y Lobeznas — Zona 8 (ago 2022)
+- II Ciclo de Temáticas Seguras: presentación de los nuevos Documentos de Base 1 y 2 de Actividades Seguras (oct 2022)
+- Responsabilidades del Educador — Zona 8 (abr–may 2023)
+- Responsabilidades del Educador 2, taller (jun 2023)
+- Relaciones Institucionales — Zona 8 (jun–jul 2023)
+- Herramientas para la gestión del Grupo Scout — Zona 8 (jul 2023)
+- El Educador y su fe 1 — Zona 8 (jul–ago 2023)
+- Involucramiento Comunitario — Zona 8 (jul–ago 2023)
+- La Gestión en Scouts de Argentina — Zona 8 (ago 2023)
+- 3.° Ciclo de Charlas Temáticas: Cuidados y preparación de comidas para celíacos en campamento (ago 2023)
+- Facilitador de Grupo y/o Acompañante — Zona 8 (sep 2023)
+- Captación y Gestión de Adultos en el Movimiento Scout — Zona 8 (sep 2023)
+- Charlas de Actividades Seguras y Apoyo en Emergencias: SAAC en el Sistema Nacional de Gestión Integral de Riesgos (SINAGIR) y Radiocomunicaciones en Actividades Scouts
+- La Promoción de Derechos en Scouts de Argentina: A Salvo del Peligro (jul 2024)
+- Aplicación del Marco Simbólico y del Sistema de Equipos en la rama Lobatos y Lobeznas — Zona 8 (jun 2025)
+- ATY GUASU 2, participante, rama Lobatos y Lobeznas — Zona 15 (jul 2025)
+- Aplicación del Sistema de Progresiones en la rama Lobatos y Lobeznas — Zona 8 (ago 2025)
+- Charla sobre acompañamiento a personas con discapacidades y padecimientos de salud mental — Semana de Promoción de Derechos (ago 2025)
+- La Promoción de Derechos en Scouts de Argentina 2026 (abr 2026)
+- Capacitación para Asesoras y Asesores Personales de Formación (APF) (abr 2026)
+- Análisis de contexto y adecuación del Programa en la rama Lobatos y Lobeznas — Zona 8 (may 2026)
+- Sistema de Equipos: liderazgo y resolución de conflictos en la rama Lobatos y Lobeznas — Zona 8 (may 2026)
+- El Clima Educativo en la rama Lobatos y Lobeznas — Zona 8 (may 2026)
+
+certs_gallery_title.es: Certificados (miniaturas)
+certs_gallery_title.en: Certificates (thumbnails)
+certs_gallery:
+- file: jota-joti-2026-participacion.webp
+  alt: Certificado: JOTA-JOTI 2026 (participación)
+  caption: JOTA-JOTI 2026 (participación, 12 insignias de desafío) · Oct 2026
+- file: jota-joti-ambassador.webp
+  alt: Certificado: Embajador JOTA-JOTI 2026
+  caption: Embajador JOTA-JOTI 2026 (reconocimiento válido hasta oct 2027)
+- file: induction-to-world-scouting-support-for-nso-leadership.webp
+  alt: Certificado: Induction to World Scouting support for NSO leadership
+  caption: Induction to World Scouting support for NSO leadership · Sep 2026
+- file: jota-joti-ambassador-course-2025.webp
+  alt: Certificado: JOTA-JOTI Ambassador Course (2025)
+  caption: JOTA-JOTI Ambassador Course (2025) · Sep 2026
+- file: jota-joti-essentials-course-2025.webp
+  alt: Certificado: JOTA-JOTI Essentials Course (2025)
+  caption: JOTA-JOTI Essentials Course (2025) · Sep 2026
+- file: task-force-essential-training.webp
+  alt: Certificado: Task Force Essential Training
+  caption: Task Force Essential Training · Sep 2026
+- file: the-2025-academy-introduction-to-safeguarding.webp
+  alt: Certificado: The 2025 Academy introduction to safeguarding
+  caption: The 2025 Academy introduction to safeguarding · Sep 2026
+- file: champions-to-prevent-gbv-series-1.webp
+  alt: Certificado: Champions to prevent GBV - Series 1
+  caption: Champions to prevent GBV - Series 1 · Aug 2026
+- file: introduction-to-the-adult-in-scouting-life-cycle.webp
+  alt: Certificado: Introduction to the Adult in Scouting Life Cycle
+  caption: Introduction to the Adult in Scouting Life Cycle · Jul 2026
+- file: liderazgo-espiritual-en-el-movimiento-scout.webp
+  alt: Certificado: Liderazgo espiritual en el Movimiento Scout
+  caption: Liderazgo espiritual en el Movimiento Scout · Jul 2026
+- file: world-scouting-gender-equality-e-learning.webp
+  alt: Certificado: World Scouting Gender Equality e-learning
+  caption: World Scouting Gender Equality e-learning · Jul 2026
+- file: la-promocin-de-derechos-en-scouts-de-argentina-2026.webp
+  alt: Certificado: La Promoción de Derechos en Scouts de Argentina 2026
+  caption: La Promoción de Derechos en Scouts de Argentina 2026 · Apr 2026
+- file: sfh-2-safe-from-harm-advanced-learning-for-wosm.webp
+  alt: Certificado: SfH 2: Safe from Harm Advanced Learning for WOSM Volunteers and Staff
+  caption: SfH 2: Safe from Harm Advanced Learning for WOSM Volunteers and Staff · Oct 2025
+- file: data-privacy.webp
+  alt: Certificado: Data Privacy and Data Protection
+  caption: Data Privacy and Data Protection · May 2025
+- file: safe-from-harm-at-the-9th-africa-scout-jamboree.webp
+  alt: Certificado: Safe from Harm at the 9th Africa Scout Jamboree
+  caption: Safe from Harm at the 9th Africa Scout Jamboree · May 2025
+- file: scouts-for-sdgs-and-the-better-world-framework.webp
+  alt: Certificado: Scouts for SDGs and the Better World Framework
+  caption: Scouts for SDGs and the Better World Framework · May 2025
+- file: sfh-2b-safe-from-harm-procedures-for-wosm-staff-and-voluntee.webp
+  alt: Certificado: SfH 2b Safe from Harm Procedures for WOSM Staff and Volunteers
+  caption: SfH 2b Safe from Harm Procedures for WOSM Staff and Volunteers · May 2025
+- file: sfh-3-being-safe-online.webp
+  alt: Certificado: SfH 3: Being Safe Online
+  caption: SfH 3: Being Safe Online · May 2025
+- file: sfh-3-estar-seguro-en-l-nea.webp
+  alt: Certificado: SfH 3: Estar seguro en línea
+  caption: SfH 3: Estar seguro en línea · May 2025
+- file: sfh-3b-being-safe-online-for-adults-in-scouting.webp
+  alt: Certificado: SfH 3B: Being Safe Online for Adults in Scouting
+  caption: SfH 3B: Being Safe Online for Adults in Scouting · May 2025
+- file: sfh-3b-estar-seguro-en-l-nea-para-adultos-en-el-escultismo.webp
+  alt: Certificado: SfH 3B: Estar seguro en línea para adultos en el escultismo
+  caption: SfH 3B: Estar seguro en línea para adultos en el escultismo · May 2025
+- file: world-scouting-projects-essentials.webp
+  alt: Certificado: World Scouting Projects Essentials
+  caption: World Scouting Projects Essentials · May 2025
+- file: world-scouting-projects-for-co-leads.webp
+  alt: Certificado: World Scouting Projects for Co-Leads
+  caption: World Scouting Projects for Co-Leads · May 2025
+- file: youth-and-peacebuilding-being-an-advocate-for-peace.webp
+  alt: Certificado: Youth and Peacebuilding: Being an advocate for Peace
+  caption: Youth and Peacebuilding: Being an advocate for Peace · May 2025
+- file: iar-ms-en-using-the-scout-brand.webp
+  alt: Certificado: IAR-MS-EN: Using the Scout Brand
+  caption: IAR-MS-EN: Using the Scout Brand · Aug 2024
+- file: adults-in-scouting-life-cycle-the-life-of-alex.webp
+  alt: Certificado: Adults in Scouting Life Cycle - The Life of Alex
+  caption: Adults in Scouting Life Cycle - The Life of Alex · Jul 2024
+- file: certificado-la-promocin-de-derechos-en-scouts-de-argentina-p.webp
+  alt: Certificado: Certificado La Promoción de Derechos en Scouts de Argentina para estar A Salvo del Peligro
+  caption: Certificado La Promoción de Derechos en Scouts de Argentina para estar A Salvo del Peligro · Jul 2024
+- file: growing-together-understanding-the-growth-context.webp
+  alt: Certificado: Growing Together (Understanding the growth context)
+  caption: Growing Together (Understanding the growth context) · Jul 2024
+- file: iar-am-en-overview-of-adults-in-scouting.webp
+  alt: Certificado: IAR-AM-EN: Overview of Adults in Scouting
+  caption: IAR-AM-EN: Overview of Adults in Scouting · Jul 2024
+- file: iar-ev-es-organizaci-n-de-eventos-nacionales-para-j-venes.webp
+  alt: Certificado: IAR-EV-ES: Organización de Eventos Nacionales para Jóvenes
+  caption: IAR-EV-ES: Organización de Eventos Nacionales para Jóvenes · Jul 2024
+- file: iar-pn-np-formulaci-n-de-pol-ticas-nacionales-formulation-of.webp
+  alt: Certificado: IAR-PN-NP: Formulación de Políticas Nacionales / Formulation of National Policies
+  caption: IAR-PN-NP: Formulación de Políticas Nacionales / Formulation of National Policies · Jul 2024
+- file: iar-pv-es-presentaciones-virtuales-efectivas.webp
+  alt: Certificado: IAR-PV-ES: Presentaciones Virtuales Efectivas
+  caption: IAR-PV-ES: Presentaciones Virtuales Efectivas · Jul 2024
+- file: insight-into-wood-badge-framework.webp
+  alt: Certificado: Insight into Wood Badge Framework
+  caption: Insight into Wood Badge Framework · Jul 2024
+- file: introduction-to-the-adults-in-scouting-life-cycle.webp
+  alt: Certificado: Introduction to the Adults in Scouting Life Cycle
+  caption: Introduction to the Adults in Scouting Life Cycle · Jul 2024
+- file: introduction-to-the-scout-method-en.webp
+  alt: Certificado: Introduction to the Scout Method
+  caption: Introduction to the Scout Method · Jul 2024
+- file: job-description-for-adults-in-scouting.webp
+  alt: Certificado: Job Description for Adults in Scouting
+  caption: Job Description for Adults in Scouting · Jul 2024
+- file: jota-joti-influencers-e-learning-course.webp
+  alt: Certificado: Jota-Joti Influencers E-learning Course
+  caption: Jota-Joti Influencers E-learning Course · Jul 2024
+- file: management-of-volunteers-in-humanitarian-crisis.webp
+  alt: Certificado: Management of volunteers in humanitarian crisis
+  caption: Management of volunteers in humanitarian crisis · Jul 2024
+- file: reviewing-your-youth-programme-with-gps.webp
+  alt: Certificado: Reviewing your Youth Programme with GPS
+  caption: Reviewing your Youth Programme with GPS · Jul 2024
+- file: safe-from-harm-at-the-43rd-world-scout-conference.webp
+  alt: Certificado: Safe from Harm at the 43rd World Scout Conference
+  caption: Safe from Harm at the 43rd World Scout Conference · Jul 2024
+- file: safe-from-harm-for-first-responders-in-humanitarian-action.webp
+  alt: Certificado: Safe from Harm for first-responders in Humanitarian Action
+  caption: Safe from Harm for first-responders in Humanitarian Action · Jul 2024
+- file: sfh-1-safe-from-harm-essential-learnings-2.webp
+  alt: Certificado: SfH 1: Safe from Harm Essential Learnings
+  caption: SfH 1: Safe from Harm Essential Learnings · Jul 2024
+- file: sfh-1-safe-from-harm-essential-learnings.webp
+  alt: Certificado: SfH 1: Safe from Harm Essential Learnings
+  caption: SfH 1: Safe from Harm Essential Learnings · Jul 2024
+- file: sfh-2-safe-from-harm-advanced-learnings-for-wosm-volunteers-.webp
+  alt: Certificado: SfH 2: Safe from Harm Advanced learnings for WOSM Volunteers and Staff
+  caption: SfH 2: Safe from Harm Advanced learnings for WOSM Volunteers and Staff · Jul 2024
+- file: sfh-3-being-safe-online.webp
+  alt: Certificado: SfH 3: Being Safe Online
+  caption: SfH 3: Being Safe Online · Jul 2024
+- file: sfh-3b-be-safe-online-for-adults-in-scouting.webp
+  alt: Certificado: SfH 3b: Be Safe Online for Adults in Scouting
+  caption: SfH 3b: Be Safe Online for Adults in Scouting · Jul 2024
+- file: sfh-4-safe-from-harm-during-online-events.webp
+  alt: Certificado: SfH 4: Safe from Harm during online events
+  caption: SfH 4: Safe from Harm during online events · Jul 2024
+- file: sfh-4a-safe-from-harm-at-the-43rd-world-scout-conference.webp
+  alt: Certificado: SfH 4A: Safe from Harm at the 43rd World Scout Conference
+  caption: SfH 4A: Safe from Harm at the 43rd World Scout Conference · Jul 2024
+- file: sfh-b-listening-ear-course-en.webp
+  alt: Certificado: SfH B: Listening Ear course (EN)
+  caption: SfH B: Listening Ear course (EN) · Jul 2024
+- file: vip-2-scouting-basics.webp
+  alt: Certificado: V.I.P. 2 - Scouting Basics
+  caption: V.I.P. 2 - Scouting Basics · Jul 2024
+- file: vip-3-volunteer-working-surrounding.webp
+  alt: Certificado: V.I.P. 3 - Volunteer Working Surrounding
+  caption: V.I.P. 3 - Volunteer Working Surrounding · Jul 2024
+- file: vip-4-the-educational-purpose-of-scouting.webp
+  alt: Certificado: V.I.P. 4 - The Educational Purpose of Scouting
+  caption: V.I.P. 4 - The Educational Purpose of Scouting · Jul 2024
+- file: vip-5-ongoing-volunteer-support.webp
+  alt: Certificado: V.I.P. 5 - Ongoing Volunteer Support
+  caption: V.I.P. 5 - Ongoing Volunteer Support · Jul 2024
+- file: vip-1course-certificate.webp
+  alt: Certificado: V.I.P.1 - Volunteering
+  caption: V.I.P.1 - Volunteering · Jul 2024
+- file: a-journey-to-growth.webp
+  alt: Certificado: A Journey to Growth
+  caption: A Journey to Growth · Jun 2024
+- file: blended-learning.webp
+  alt: Certificado: Blended Learning
+  caption: Blended Learning · Jun 2024
+- file: explorando-la-puntuaci-n-la-evidencia-y-las-no-conformidades.webp
+  alt: Certificado: Explorando la puntuación, la evidencia y las No Conformidades Mayores de GSAT
+  caption: Explorando la puntuación, la evidencia y las No Conformidades Mayores de GSAT · Jun 2024
+- file: explorando-lo-invisible-desarrollo-espiritual-en-el-movimien.webp
+  alt: Certificado: Explorando lo invisible: desarrollo espiritual en el Movimiento Scout
+  caption: Explorando lo invisible: desarrollo espiritual en el Movimiento Scout · Jun 2024
+- file: iar-ms-es-uso-de-la-marca-scout.webp
+  alt: Certificado: IAR-MS-ES: Uso de la Marca Scout
+  caption: IAR-MS-ES: Uso de la Marca Scout · Jun 2024
+- file: inducci-n-a-los-ods-y-el-marco-better-world-para-consultores.webp
+  alt: Certificado: Inducción a los ODS y el Marco Better World para consultores
+  caption: Inducción a los ODS y el Marco Better World para consultores · Jun 2024
+- file: inducci-n-de-asociaciones-para-consultores.webp
+  alt: Certificado: Inducción de Asociaciones para Consultores
+  caption: Inducción de Asociaciones para Consultores · Jun 2024
+- file: introducci-n-a-la-acci-n-humanitaria.webp
+  alt: Certificado: Introducción a la Acción Humanitaria
+  caption: Introducción a la Acción Humanitaria · Jun 2024
+- file: introducci-n-a-las-habilidades-de-consultor-a.webp
+  alt: Certificado: Introducción a las habilidades de consultoría
+  caption: Introducción a las habilidades de consultoría · Jun 2024
+- file: introduction-to-the-scout-method-es-introducci-n-al-m-todo-s.webp
+  alt: Certificado: Introduction to the Scout Method - ES (Introducción al Método Scout)
+  caption: Introduction to the Scout Method - ES (Introducción al Método Scout) · Jun 2024
+- file: online-yltc-2024.webp
+  alt: Certificado: Online YLTC 2024
+  caption: Online YLTC 2024 · Jun 2024
+- file: pj-06-animaci-n-territorial-del-programa-de-j-venes.webp
+  alt: Certificado: PJ-06: Animación territorial del Programa de Jóvenes
+  caption: PJ-06: Animación territorial del Programa de Jóvenes · Jun 2024
+- file: revise-su-programa-para-j-venes-con-gps.webp
+  alt: Certificado: Revise su programa para jóvenes con GPS
+  caption: Revise su programa para jóvenes con GPS · Jun 2024
+- file: scouts-of-the-world-award.webp
+  alt: Certificado: Scouts of the World Award
+  caption: Scouts of the World Award · Jun 2024
+- file: scouts-por-los-ods-y-el-marco-mundo-mejor.webp
+  alt: Certificado: Scouts por los ODS y el Marco Mundo Mejor
+  caption: Scouts por los ODS y el Marco Mundo Mejor · Jun 2024
+- file: sfh-1-aprendizajes-fundamentales-de-a-salvo-del-peligro.webp
+  alt: Certificado: SfH 1: Aprendizajes fundamentales de A salvo del peligro
+  caption: SfH 1: Aprendizajes fundamentales de A salvo del peligro · Jun 2024
+- file: sfh-2-formaci-n-avanzada-sobre-a-salvo-del-peligro-para.webp
+  alt: Certificado: SfH 2: Formación avanzada sobre A Salvo del Peligro para voluntarios, voluntarias y personal
+  caption: SfH 2: Formación avanzada sobre A Salvo del Peligro para voluntarios, voluntarias y personal · Jun 2024
+- file: sfh-2b-procedimientos-para-el-personal-y-los-voluntarios-de-.webp
+  alt: Certificado: SfH 2b: Procedimientos para el personal y los voluntarios de la OMMS A Salvo del Peligro
+  caption: SfH 2b: Procedimientos para el personal y los voluntarios de la OMMS A Salvo del Peligro · Jun 2024
+- file: sfh-3-estar-seguro-en-l-nea.webp
+  alt: Certificado: SfH 3: Estar seguro en línea
+  caption: SfH 3: Estar seguro en línea · Jun 2024
+- file: sfh-4-curso-a-salvo-del-peligro-durante-eventos-en-l-nea.webp
+  alt: Certificado: SfH 4: Curso A Salvo del Peligro durante Eventos en línea
+  caption: SfH 4: Curso A Salvo del Peligro durante Eventos en línea · Jun 2024
+- file: sfh-b-curso-para-listening-ears-es.webp
+  alt: Certificado: SfH B: Curso para Listening Ears (ES)
+  caption: SfH B: Curso para Listening Ears (ES) · Jun 2024
+- file: social-impact-studies-introductory-course.webp
+  alt: Certificado: Social Impact Studies - Introductory Course
+  caption: Social Impact Studies - Introductory Course · Jun 2024
+- file: software-training-smartcat.webp
+  alt: Certificado: Software training: Smartcat
+  caption: Software training: Smartcat · Jun 2024
+- file: sustainability-e-learning.webp
+  alt: Certificado: Sustainability E-learning
+  caption: Sustainability E-learning · Jun 2024
+- file: tracking-membership-growth.webp
+  alt: Certificado: Tracking Membership Growth
+  caption: Tracking Membership Growth · Jun 2024
+- file: activating-the-earth-tribe-initiative-in-your-community.webp
+  alt: Certificado: Activating the Earth Tribe Initiative in your Community
+  caption: Activating the Earth Tribe Initiative in your Community · May 2024
+- file: ciclo-de-vida-de-los-adultos-en-el-movimiento-scout-la-vida-.webp
+  alt: Certificado: Ciclo de vida de los Adultos en el Movimiento Scout - La vida de Alex
+  caption: Ciclo de vida de los Adultos en el Movimiento Scout - La vida de Alex · May 2024
+- file: iar-am-es-generalidades-de-adultos-en-el-movimiento-scout.webp
+  alt: Certificado: IAR-AM-ES: Generalidades de Adultos en el Movimiento Scout
+  caption: IAR-AM-ES: Generalidades de Adultos en el Movimiento Scout · May 2024
+- file: iar-dp-es-di-logo-por-la-paz.webp
+  alt: Certificado: IAR-DP-ES: Diálogo por la Paz
+  caption: IAR-DP-ES: Diálogo por la Paz · May 2024
+- file: iar-ds-es-desarrollo-sostenible.webp
+  alt: Certificado: IAR-DS-ES: Desarrollo Sostenible
+  caption: IAR-DS-ES: Desarrollo Sostenible · May 2024
+- file: iar-rp-es-pol-ticas-mundiales-y-de-la-regi-n-interamericana.webp
+  alt: Certificado: IAR-RP-ES: Políticas Mundiales y de la Región Interamericana
+  caption: IAR-RP-ES: Políticas Mundiales y de la Región Interamericana · May 2024
+- file: ig-ge-igualdad-de-g-nero-en-interam-rica-gender-equality-in-.webp
+  alt: Certificado: IAR-IG-GE: Igualdad de Género en Interamérica / Gender Equality in Interamerica
+  caption: IAR-IG-GE: Igualdad de Género en Interamérica / Gender Equality in Interamerica · May 2024
+- file: messengers-of-peace.webp
+  alt: Certificado: Messengers of Peace and Scouts Platforms
+  caption: Messengers of Peace and Scouts Platforms · May 2024
+- file: copy-of-mariano-s-cosentino.webp
+  alt: Certificado: Charla sobre acompañamiento a personas con discapacidades y padecimientos de salud mental
+  caption: Charla sobre acompañamiento a personas con discapacidades y padecimientos de salud mental
+- file: online-yltc-2025.webp
+  alt: Certificado: JOTA-JOTI 2025 (participación)
+  caption: JOTA-JOTI 2025 (participación)
+- file: jota-joti-certificate.webp
+  alt: Certificado: JOTA-JOTI 2024 (participación)
+  caption: JOTA-JOTI 2024 (participación)
 
 photos_title.es: Fotos
 photos_title.en: Photos

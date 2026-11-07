@@ -135,15 +135,22 @@ def icon(name):
     return f'<span class="ico i-{name}" aria-hidden="true"></span>'
 
 
-def gallery(photos):
+def gallery(photos, folder="photos"):
     if not photos:
         return ""
     figs = "".join(
-        f'<figure><img src="/assets/photos/{html.escape(p["file"])}" alt="{html.escape(p["alt"])}" loading="lazy">'
+        f'<figure><img src="/assets/{folder}/{html.escape(p["file"])}" alt="{html.escape(p["alt"])}" loading="lazy">'
         f'<figcaption>{T(p["caption"])}</figcaption></figure>'
         for p in photos
     )
     return f'<div class="gallery">{figs}</div>'
+
+
+def cert_gallery(title, items):
+    """Miniaturas de certificados dentro de un desplegable (las imágenes están en assets/certs)."""
+    if not items:
+        return ""
+    return f'<details class="cert"><summary>{title} ({len(items)})</summary>{gallery(items, "certs")}</details>'
 
 
 def btn(href, ico, label, primary=False, **attrs):
@@ -327,8 +334,15 @@ def item_html(i):
 def creation_page(c):
     parts = [f'<p class="crumb"><a href="/projects.html">← {T(ui["nav_projects"])}</a></p>', f"<h1>{T(c['title'])}</h1>"]
     parts.append(f'<p class="lead">{joined(T(ui["kind_" + c["kind"]]), T(c["when"]) if get(c, "when") else "")}</p>')
+    if get(c, "image"):
+        parts.append(
+            f'<figure class="hero-img"><img src="/assets/projects/{html.escape(c["image"])}" '
+            f'alt="{html.escape(plain_text(get(c, "image_alt", "")) or plain_text(c["title"]))}"></figure>'
+        )
     parts.append(f"<p>{T(c['summary'])}</p>")
     parts += [f"<p>{T(p)}</p>" for p in get(c, "body", [])]
+    if get(c, "gallery"):
+        parts.append(gallery(c["gallery"], "projects"))
     if get(c, "items"):
         parts.append(f'<h2>{T(ui["includes"])}</h2><ul class="plain">{"".join(item_html(i) for i in c["items"])}</ul>')
     links = list(get(c, "links", []))
@@ -548,9 +562,10 @@ def cv_body(c, jobs):
 
 
 def project_card(c, featured=False):
+    img = f'<img class="card-img" src="/assets/projects/{html.escape(c["image"])}" alt="" loading="lazy">' if get(c, "image") else ""
     return (
         f'<a class="card{" featured" if featured else ""}" href="/projects/{c["slug"]}.html">'
-        f'{icon(KIND_ICON[c["kind"]])}<h3>{T(c["title"])}</h3><p>{T(c["summary"])}</p></a>'
+        f'{img}{icon(KIND_ICON[c["kind"]])}<h3>{T(c["title"])}</h3><p>{T(c["summary"])}</p></a>'
     )
 
 
@@ -628,8 +643,10 @@ def courses_body(c):
 
 def certs_body(c):
     def group(x):
+        badge = get(x, "badge")
+        img = f'<img class="cert-badge" src="/assets/certifications/{html.escape(badge)}" alt="" loading="lazy">' if badge else ""
         return (
-            f'<details class="cert"><summary>{esc(x["name"])}</summary><p>'
+            f'<details class="cert"><summary>{img}{esc(x["name"])}</summary><p>'
             + "".join(f'<span class="tag">{esc(i)}</span>' for i in x["items"])
             + "</p></details>"
         )
@@ -643,6 +660,9 @@ def certs_body(c):
 {certs}
 <h2>{T(c["other_title"])}</h2>
 {others}
+<h2>{T(c["gallery_title"])}</h2>
+<p>{T(c["gallery_note"])}</p>
+{"".join(cert_gallery(T(c["gal_" + g + "_title"]), c["gal_" + g]) for g in ("microsoft", "att", "linkedin", "edx", "humanitarian", "other"))}
 """
 
 
@@ -678,6 +698,10 @@ def scout_body(c):
 {ul(c["recognitions"])}
 <h2>{T(c["photos_title"])}</h2>
 {gallery(c["photos"])}
+<h2>{T(c["courses_title"])}</h2>
+<details class="cert"><summary>World Scouting (LMS) ({len(c["courses"])})</summary><p>{T(c["courses_note"])}</p>{ul(c["courses"])}</details>
+<details class="cert"><summary>{T(c["courses_ar_title"])} ({len(c["courses_ar"])})</summary><p>{T(c["courses_ar_note"])}</p>{ul(c["courses_ar"])}</details>
+{cert_gallery(T(c["certs_gallery_title"]), c["certs_gallery"])}
 """
 
 

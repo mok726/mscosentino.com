@@ -1,0 +1,15 @@
+title: Arbolito
+kind: software
+when: 1997
+summary.es: Programita navideño en Visual Basic 5: un ícono en la bandeja del sistema, con menú para encenderlo y apagarlo, que desea felices fiestas.
+summary.en: A small Christmas program in Visual Basic 5: a system-tray icon with an on/off menu that wishes you happy holidays.
+
+body:
+- es: Es un proyecto de Visual Basic 5 de 1997, con el formulario, el módulo que maneja el ícono de la bandeja del sistema (IconInTaskBar) y el archivo de proyecto. Muestra un mensaje de Feliz Navidad y Próspero Año Nuevo, y desde el ícono se puede apagar, volver a encender, ver el acerca de o cerrarlo. Lo conservo como recuerdo de aquellos años.
+  en: It is a 1997 Visual Basic 5 project, with the form, the module that handles the system-tray icon (IconInTaskBar) and the project file. It shows a Merry Christmas and Happy New Year message, and from the icon you can switch it off and on, see the about box or close it. I keep it as a souvenir of those years.
+
+links:
+- site: Código fuente
+  es: Código fuente (ZIP, 4 KB)
+  en: Source code (ZIP, 4 KB)
+  url: /assets/projects/arbolito-vb5.zip

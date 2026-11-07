@@ -1,6 +1,9 @@
 title: REG_2_ADMX
 kind: software
 when: 2010
+image: reg-2-admx.jpg
+image_alt.es: Editor de directivas de grupo mostrando una plantilla creada con REG_2_ADMX
+image_alt.en: Group Policy editor showing a template created with REG_2_ADMX
 summary.es: Convierte archivos de registro (.reg) en plantillas de directiva ADMX/ADML para usar con las directivas de grupo (GPO). Escrito en VBScript.
 summary.en: Converts registry (.reg) files into ADMX/ADML policy templates for use with Group Policy (GPO). Written in VBScript.
 

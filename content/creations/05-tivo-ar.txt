@@ -1,6 +1,9 @@
 title: TiVo AR y XMLTV
 kind: software
 when: 2005 – 2019
+image: tivo-ar.jpg
+image_alt.es: Guía de programación en pantalla de un TiVo
+image_alt.en: TiVo on-screen program guide
 summary.es: Adaptación de equipos TiVo de Estados Unidos para funcionar en Argentina y mantenimiento de los módulos de XMLTV para la grilla de TV argentina.
 summary.en: Adapting US TiVo units to work in Argentina and maintaining the XMLTV modules for Argentine TV listings.
 

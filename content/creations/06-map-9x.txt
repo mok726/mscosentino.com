@@ -1,0 +1,43 @@
+title: MAP_9x
+kind: software
+when.es: Años 90
+when.en: 1990s
+image: map-9x-bienvenida.png
+image_alt.es: Pantalla de bienvenida de MAP_9x con el logo de la compañía, el mensaje y el avance del mapeo de unidades
+image_alt.en: MAP_9x welcome screen with the company logo, the message and the drive-mapping progress
+summary.es: Programa para mapear unidades de red en estaciones Windows 95/98, con pantalla de bienvenida y un solo archivo INI de configuración.
+summary.en: A program that maps network drives on Windows 95/98 workstations, with a welcome screen and a single INI configuration file.
+
+body:
+- es: Nació para resolver un problema real: en los scripts de inicio de sesión de Windows NT, un comando como NET USE con la variable %USERNAME% no funcionaba en las estaciones Windows 95/98, porque la variable no tenía valor. Como administrador de una red académica, con más de 500 usuarios que cambiaban de estación libremente (más del 80 % con Windows 95), no me convencía ninguna de las soluciones habituales. Así nació MAP_95, y su evolución es MAP_9x v2.0.
+  en: It was born to solve a real problem: in Windows NT logon scripts, a NET USE command using the %USERNAME% variable did not work on Windows 95/98 workstations, because the variable had no value. As administrator of an academic network with over 500 users who moved between workstations freely (more than 80% on Windows 95), none of the usual workarounds convinced me. That is how MAP_95 came about, and MAP_9x v2.0 is its evolution.
+- es: Permite mapear varios directorios personales por usuario, o unidades distintas según los grupos globales del dominio a los que pertenezca. Informa cada tarea y un resumen final (unidades mapeadas y errores).
+  en: It can map several home directories per user, or different drives depending on the domain global groups the user belongs to. It reports every task and a final summary (drives mapped and errors).
+- es: La pantalla de bienvenida muestra el nombre y el logo de la organización y un mensaje de largo casi ilimitado, tomado de un archivo de texto en cualquier lugar de la red, para comunicar novedades o normas. Se cierra sola después de un tiempo.
+  en: The welcome screen shows the organization’s name and logo and a message of almost unlimited length, read from a text file anywhere on the network, to share news or rules. It closes by itself after a delay.
+- es: La interfaz está en español e inglés, y permite usar en las estaciones variables como %USERNAME% o %PDC% que Windows 9x no tenía. El manual (19 páginas) explica la instalación del servidor y del cliente, los parámetros de línea de comandos y las preguntas frecuentes.
+  en: The interface is in Spanish and English, and lets you use variables such as %USERNAME% and %PDC% that Windows 9x did not have on the workstations. The manual (19 pages) covers server and client installation, command-line parameters and FAQs.
+
+gallery:
+- file: map-9x-welcome.png
+  alt: Pantalla de bienvenida de MAP_9x en inglés
+  caption.es: La misma pantalla en inglés.
+  caption.en: The same screen in English.
+- file: map-95-bienvenida.jpg
+  alt: Pantalla de bienvenida de MAP_95, la primera versión
+  caption.es: MAP_95, la primera versión.
+  caption.en: MAP_95, the first version.
+- file: map-95-ayuda.jpg
+  alt: Ayuda de MAP_95
+  caption.es: Ayuda de MAP_95.
+  caption.en: MAP_95 help.
+
+links:
+- site: Manual (ES)
+  es: Manual en español (PDF)
+  en: Manual in Spanish (PDF)
+  url: /assets/projects/map-9x-manual-es.pdf
+- site: Manual (EN)
+  es: Manual en inglés (PDF)
+  en: Manual in English (PDF)
+  url: /assets/projects/map-9x-manual-en.pdf

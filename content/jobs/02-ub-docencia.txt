@@ -3,16 +3,16 @@
 # Opcionales: role, period, roles, resp (responsabilidades), achievements (logros), photos.
 
 company: Universidad de Belgrano
-role.es: Profesor — Facultad de Tecnología Informática
-role.en: Professor — Faculty of Information Technology
+role.es: Profesor Titular — Facultad de Tecnología Informática
+role.en: Full Professor — Faculty of Information Technology
 period.es: Mar 2016 – Actualidad
 period.en: Mar 2016 – Present
 summary.es: Docencia en la Facultad de Tecnología Informática, en las carreras de Ingeniería Informática y Licenciatura en Sistemas.
 summary.en: Teaching at the Faculty of Information Technology, in the Computer Engineering and Systems Degree programs.
 
 roles:
-- title.es: Profesor
-  title.en: Professor
+- title.es: Profesor Titular
+  title.en: Full Professor
   period.es: Abr 2021 – Actualidad
   period.en: Apr 2021 – Present
   place: On-site
