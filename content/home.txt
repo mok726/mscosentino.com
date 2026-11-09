@@ -33,17 +33,23 @@ since_title.en: Since 2015
 timeline:
 - year.es: Hoy
   year.en: Today
-  es: Area Manager, Information MGT en AT&T y profesor titular en la Universidad de Belgrano. Estudio inteligencia artificial: Claude Code in Action y AI Product Security.
-  en: Area Manager, Information MGT at AT&T and full professor at Universidad de Belgrano. Studying artificial intelligence: Claude Code in Action and AI Product Security.
+  es: Area Manager, Information MGT en AT&T y profesor titular en la Universidad de Belgrano.
+  en: Area Manager, Information MGT at AT&T and full professor at Universidad de Belgrano.
 - year: Sep 2026
   es: Recibo la Insignia de Madera en Programa (Lobatos y Lobeznas) y empiezo a desempeñarme como Formador Scout.
   en: I receive the Wood Badge in Program (Cub Scouts) and begin serving as a Scout trainer.
 - year: 2026
-  es: El 1 de enero termina mi etapa como MCT independiente, que empezó en 1999.
-  en: On 1 January my independent MCT career, which began in 1999, comes to an end.
-- year: 2023 – 2025
-  es: AT&T Believes Impact Award (Community Leader) tres años seguidos; en 2023 también Voluntario del Año.
-  en: AT&T Believes Impact Award (Community Leader) three years in a row; also Volunteer of the Year in 2023.
+  es: El 1 de enero termina mi etapa como MCT activo (empecé en 1999) y actualmente soy MCT Alumni.
+  en: On 1 January my time as an active MCT (which began in 1999) comes to an end, and I am now an MCT Alumni.
+- year: 2025
+  es: AT&T Believes Impact Award (Community Leader).
+  en: AT&T Believes Impact Award (Community Leader).
+- year: 2024
+  es: AT&T Believes Impact Award (Community Leader).
+  en: AT&T Believes Impact Award (Community Leader).
+- year: 2023
+  es: AT&T Believes Impact Award (Community Leader) y Voluntario del Año.
+  en: AT&T Believes Impact Award (Community Leader) and Volunteer of the Year.
 - year: 2022
   es: AT&T Global Volunteer Award, en voluntariado y servicios a la comunidad.
   en: AT&T Global Volunteer Award, for volunteering and community services.

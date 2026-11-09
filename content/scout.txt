@@ -30,8 +30,10 @@ recognitions_title.en: Recognitions
 recognitions:
 - es: **Insignia de Madera** (Wood Badge) en Programa — Lobatos y Lobeznas, septiembre de 2026
   en: **Wood Badge** in Program — Cub Scouts (Lobatos y Lobeznas), September 2026
-- es: AT&T Believes Impact Award — Community Leader (2023, 2024 y 2025); en 2023 también Voluntario del Año
-  en: AT&T Believes Impact Award — Community Leader (2023, 2024 and 2025); Volunteer of the Year in 2023
+- AT&T Believes Impact Award — Community Leader (2025)
+- AT&T Believes Impact Award — Community Leader (2024)
+- es: AT&T Believes Impact Award — Community Leader y Voluntario del Año (2023)
+  en: AT&T Believes Impact Award — Community Leader and Volunteer of the Year (2023)
 - AT&T Global Volunteer Award (2022)
 - es: **Embajador JOTA-JOTI 2026** (reconocimiento válido hasta octubre de 2027); participé en JOTA-JOTI 2024, 2025 y 2026 (en 2026 con 12 insignias de desafío)
   en: **JOTA-JOTI Ambassador 2026** (recognition valid until October 2027); I took part in JOTA-JOTI 2024, 2025 and 2026 (12 challenge badges in 2026)

@@ -179,7 +179,8 @@ NAV = [
     ("/", "index.html", "nav_home"),
     ("/cv.html", "cv.html", "nav_cv"),
     ("/projects.html", "projects.html", "nav_projects"),
-    ("/blog.html", "blog.html", "nav_blog"),
+    # Blog oculto del menu (las paginas se siguen generando): descomentar para mostrarlo
+    # ("/blog.html", "blog.html", "nav_blog"),
     ("/courses.html", "courses.html", "nav_courses"),
     ("/certifications.html", "certifications.html", "nav_certs"),
     ("/events.html", "events.html", "nav_events"),
@@ -195,7 +196,7 @@ def social():
         + f'<a class="soc" href="{site["github"]}" aria-label="GitHub">{icon("github")}</a>'
         + f'<a class="soc" href="{site["facebook"]}" aria-label="Facebook">{icon("facebook")}</a>'
         + f'<a class="soc" href="{site["x"]}" aria-label="X (personal)">{icon("x")}</a>'
-        + f'<a class="soc" href="{site["x_work"]}" aria-label="X ({html.escape(site["x_work_label"])})">{icon("x")}<small>MCT</small></a>'
+        + f'<a class="soc" href="{site["x_work"]}" aria-label="X ({html.escape(site["x_work_label"])})">{icon("x")}<small>Pro</small></a>'
     )
 
 
@@ -502,8 +503,8 @@ def home_body(c):
       {btn(site["linkedin"], "linkedin", "LinkedIn", primary=True)}
       {btn(site["github"], "github", "GitHub")}
       {btn(site["facebook"], "facebook", "Facebook")}
-      {btn(site["x"], "x", "X")}
-      {btn(site["x_work"], "x", esc(site["x_work_label"]))}
+      {btn(site["x"], "x", T({"es": "X personal", "en": "Personal X"}))}
+      {btn(site["x_work"], "x", T({"es": "X profesional", "en": "Professional X"}))}
       {mail}
     </div>
   </div>
@@ -521,7 +522,6 @@ def home_body(c):
 <div class="cards">
   {card("/cv.html", "work", T(ui["nav_cv"]), T(c["card_cv"]))}
   {card("/projects.html", "code", T(ui["nav_projects"]), T(c["card_projects"]))}
-  {card("/blog.html", "book", T(ui["nav_blog"]), T(c["card_blog"]))}
   {card("/courses.html", "school", T(ui["nav_courses"]), T(c["card_courses"]))}
   {card("/certifications.html", "verified", T(ui["nav_certs"]), T(c["card_certs"]))}
   {card("/events.html", "event", T(ui["nav_events"]), T(c["card_events"]))}

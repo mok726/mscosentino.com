@@ -36,7 +36,10 @@ education:
 recognitions_title.es: Reconocimientos
 recognitions_title.en: Recognitions
 recognitions:
-- AT&T Believes Impact Award — Community Leader (2023, 2024, 2025)
+- AT&T Believes Impact Award — Community Leader (2025)
+- AT&T Believes Impact Award — Community Leader (2024)
+- es: AT&T Believes Impact Award — Community Leader y Voluntario del Año (2023)
+  en: AT&T Believes Impact Award — Community Leader and Volunteer of the Year (2023)
 - AT&T Global Volunteer Award (2022)
 - Microsoft MCT 20th Anniversary Award (2019)
 - es: Charter Member — Microsoft Certified Solutions Expert: Cloud Platform and Infrastructure; Solutions Associate: Web Applications; Solutions Developer: App Builder (2016)
