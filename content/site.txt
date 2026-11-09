@@ -17,5 +17,5 @@ x_work_label: MCT Argentina
 
 # Perfiles de creación
 thingiverse: https://www.thingiverse.com/marianok
-printables: https://www.printables.com/@marianok_884402
+printables: https://www.printables.com/@marianok
 instructables: https://www.instructables.com/member/marianok
