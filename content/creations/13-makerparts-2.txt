@@ -31,3 +31,45 @@ links:
   url: https://www.thingiverse.com/marianok/collections/15106682/things
   es: Colección MakerParts 2 All-Metal
   en: MakerParts 2 All-Metal collection
+- site: Printables 1
+  url: https://www.printables.com/model/485516
+  es: Soporte del ventilador en Printables
+  en: Layer fan bracket on Printables
+- site: Printables 2
+  url: https://www.printables.com/model/485517
+  es: MK1 con BLTouch en Printables
+  en: MK1 holder with BLTouch on Printables
+- site: Printables 3
+  url: https://www.printables.com/model/485525
+  es: Contenedores de bolsillo en Printables
+  en: Pocket containers on Printables
+
+image: mp-fan-2.jpg
+image_alt.es: Soporte impreso del ventilador de capa
+image_alt.en: Printed layer fan bracket
+
+gallery:
+- file: mp-fan-1.jpg
+  alt: Modelo 3D del soporte del ventilador de capa
+  caption.es: Soporte del ventilador de capa (modelo 3D).
+  caption.en: Layer fan bracket (3D model).
+- file: mp-fan-bltouch-1.jpg
+  alt: Modelo 3D del soporte con BLTouch
+  caption.es: Variante con soporte para BLTouch (modelo 3D).
+  caption.en: BLTouch variant (3D model).
+- file: mp-mk1-fan-2.jpg
+  alt: Soporte MK1 con BLTouch impreso
+  caption.es: Soporte MK1 con BLTouch, impreso.
+  caption.en: MK1 holder with BLTouch, printed.
+- file: mp-mk1-fan-1.jpg
+  alt: Modelo 3D del soporte MK1 con BLTouch
+  caption.es: Soporte MK1 con BLTouch (modelo 3D).
+  caption.en: MK1 holder with BLTouch (3D model).
+- file: mp-pocket-1.jpg
+  alt: Contenedor de bolsillo en la cama de impresión
+  caption.es: Contenedor de bolsillo en su ranura.
+  caption.en: Pocket container in its slot.
+- file: mp-pocket-2.jpg
+  alt: Contenedor de bolsillo, otra vista
+  caption.es: Otra vista del contenedor.
+  caption.en: Another view of the container.

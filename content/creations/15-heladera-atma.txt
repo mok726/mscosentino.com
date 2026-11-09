@@ -21,3 +21,29 @@ links:
   url: https://www.thingiverse.com/marianok/collections/23475768/things
   es: Colección CASA
   en: HOME collection
+- site: Printables 1
+  url: https://www.printables.com/model/485520
+  es: Soporte lateral en Printables
+  en: Side support on Printables
+- site: Printables 2
+  url: https://www.printables.com/model/485519
+  es: Soporte trasero en Printables
+  en: Rear support on Printables
+
+image: heladera-lateral-foto.jpg
+image_alt.es: Foto del soporte lateral nuevo junto al soporte original roto, marcados en rojo
+image_alt.en: Photo of the new side support next to the broken original, marked in red
+
+gallery:
+- file: heladera-trasero-foto.jpg
+  alt: Soporte trasero nuevo junto al original roto
+  caption.es: El soporte trasero (nuevo) y el original roto.
+  caption.en: The new rear support next to the broken original.
+- file: atma-lateral-2.jpg
+  alt: Modelo 3D del soporte lateral
+  caption.es: Modelo 3D del soporte lateral.
+  caption.en: 3D model of the side support.
+- file: atma-trasero-2.jpg
+  alt: Modelo 3D del soporte trasero
+  caption.es: Modelo 3D del soporte trasero.
+  caption.en: 3D model of the rear support.

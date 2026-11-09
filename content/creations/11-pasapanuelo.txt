@@ -17,3 +17,17 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:5599232
+- site: Printables
+  url: https://www.printables.com/model/485513
+  es: Pasa pañuelo en Printables
+  en: Neckerchief slide on Printables
+
+image: pasapanuelo-1.jpg
+image_alt.es: Modelo 3D del pasa pañuelo
+image_alt.en: 3D model of the neckerchief slide
+
+gallery:
+- file: pasapanuelo-2.jpg
+  alt: El pasa pañuelo impreso
+  caption.es: La pieza impresa.
+  caption.en: The printed part.

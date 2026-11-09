@@ -11,3 +11,7 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:5532488
+
+image: sello-lobo-1.jpg
+image_alt.es: Modelo 3D del sello en relieve del lobo
+image_alt.en: 3D model of the wolf embossing stamp

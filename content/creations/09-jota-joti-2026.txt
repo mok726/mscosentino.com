@@ -1,0 +1,31 @@
+title.es: Canuto personalizable — Jota Joti 2026
+title.en: Customizable neckerchief slide — Jota Joti 2026
+kind: 3d
+when: 2026
+image: jota-joti-2026-2.jpg
+image_alt.es: Modelo 3D del canuto con el configurador del Jota Joti 2026
+image_alt.en: 3D model of the Jota Joti 2026 neckerchief slide made with the customizer
+summary.es: Configurador en OpenSCAD para que cada participante del Jota Joti 2026 diseñe su propio canuto (pasapañuelo): imagen, texto, letra, posición y orientación.
+summary.en: An OpenSCAD customizer so each Jota Joti 2026 participant could design their own neckerchief slide: image, text, font, position and orientation.
+
+body:
+- es: Para nuestro evento del Jota Joti 2026 queríamos darle a cada participante un canuto único, y decidimos darles las herramientas para que lo diseñaran ellos. Por eso creé este configurador, que permite elegir la imagen, el texto, el tipo de letra, la posición y la orientación, entre otras opciones.
+  en: For our Jota Joti 2026 event we wanted to give every participant a unique neckerchief slide, so we decided to give them the tools to design it themselves. That is why I created this customizer, which lets you choose the image, the text, the font, the position and the orientation, among other options.
+- es: Incluye unas 20 imágenes (las que ofrecimos a los participantes), pero sirve cualquier SVG simple. Parte del código se basa en mis llaveros de la manada, y estaba pensado para un canuto como el del Grupo Scout-Guías “San Pablo”; por tiempos y producción terminamos usándolo en un modelo más simple.
+  en: It includes about 20 images (the ones we offered the participants), but any simple SVG works. Part of the code is based on my cub pack keychains, and it was meant for a neckerchief slide like the one for the Scout-Guías “San Pablo” group; because of time and production we ended up using it on a simpler model.
+- es: En la publicación también está mi primer diseño de la base del canuto (iba pegada). Más tarde un colega diseñó una base mejor y más segura; no tengo su STL, pero hay fotos para ver cómo es.
+  en: The listing also includes my first design of the slide body (a glue-on). A colleague later designed a better, more secure base; I do not have its STL, but there are photos to see how it looks.
+- es: Licencia: Creative Commons Atribución–CompartirIgual 4.0.
+  en: License: Creative Commons Attribution–ShareAlike 4.0.
+
+gallery:
+- file: jota-joti-2026-1.jpg
+  alt: Disco impreso en 3D con el diseño del Jota Joti 2026 sobre una mesa celeste
+  caption.es: Una de las piezas impresas.
+  caption.en: One of the printed pieces.
+
+links:
+- site: Thingiverse
+  url: https://www.thingiverse.com/thing:7432772
+- site: Printables
+  url: https://www.printables.com/model/1906944-jota-joti-2026-canuto-neckerchief-slide

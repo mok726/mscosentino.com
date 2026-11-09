@@ -23,3 +23,29 @@ links:
   url: https://www.thingiverse.com/marianok/collections/18418560/things
   es: Colección Harry Potter
   en: Harry Potter collection
+- site: Printables 1
+  url: https://www.printables.com/model/485521
+  es: Hogwarts Drawer pull en Printables
+  en: Hogwarts Drawer pull on Printables
+- site: Printables 2
+  url: https://www.printables.com/model/485522
+  es: Harry Potter Closet door Pull en Printables
+  en: Harry Potter Closet door Pull on Printables
+
+image: hp-placard-1.jpg
+image_alt.es: Tirador de puerta de placard con las letras H y P instalado
+image_alt.en: Closet door pull with the letters H and P installed
+
+gallery:
+- file: hp-cajon-1.jpg
+  alt: Tirador de cajón con el escudo de Gryffindor
+  caption.es: Tirador de cajón: Gryffindor.
+  caption.en: Drawer pull: Gryffindor.
+- file: hp-cajon-2.jpg
+  alt: Tirador de cajón con el escudo de Ravenclaw
+  caption.es: Tirador de cajón: Ravenclaw.
+  caption.en: Drawer pull: Ravenclaw.
+- file: hp-placard-2.jpg
+  alt: Modelo 3D de las letras H y P
+  caption.es: Modelo 3D de las letras.
+  caption.en: 3D model of the letters.

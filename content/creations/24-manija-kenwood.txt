@@ -1,0 +1,33 @@
+title.es: Manija de repuesto para circulador Kenwood
+title.en: Replacement handle for an old Kenwood fan
+kind: 3d
+when: 2024
+image: kenwood-hero.jpg
+image_alt.es: Manija negra impresa en 3D junto a la pieza original de un circulador Kenwood
+image_alt.en: Black 3D-printed handle next to the original part of a Kenwood fan
+summary.es: Manija de reemplazo para un viejo circulador Kenwood, con refuerzos para soportar el peso y la parte inferior redondeada como la original.
+summary.en: Replacement handle for an old Kenwood fan, with reinforcements to take the load and a rounded underside like the original.
+
+body:
+- es: Es una manija de reemplazo para un viejo ventilador Kenwood. Nada especial: unos refuerzos para que soporte el peso sin romperse y el lado inferior redondeado, para que sea más ergonómica (copiando el modelo original).
+  en: This is a replacement handle for an old Kenwood fan. Nothing fancy: a few reinforcements so it does not break under load, and a rounded underside to make it easier on the hands (replicating the original design).
+- es: Licencia: Creative Commons Atribución–CompartirIgual 4.0.
+  en: License: Creative Commons Attribution–ShareAlike 4.0.
+
+gallery:
+- file: kenwood-foto-1.jpg
+  alt: Manija instalada en el ventilador
+  caption.es: La manija instalada.
+  caption.en: The handle installed.
+- file: kenwood-foto-2.jpg
+  alt: Manija nueva junto a la original
+  caption.es: La manija nueva junto a la pieza original.
+  caption.en: The new handle next to the original part.
+- file: kenwood-foto-3.jpg
+  alt: Piezas originales sobre el ventilador
+  caption.es: Las piezas originales del ventilador.
+  caption.en: The original parts on the fan.
+
+links:
+- site: Printables
+  url: https://www.printables.com/model/1056447

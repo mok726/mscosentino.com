@@ -13,3 +13,17 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:6171710
+- site: Printables
+  url: https://www.printables.com/model/557531
+  es: Llaveros en Printables
+  en: Keychains on Printables
+
+image: llaveros-1.jpg
+image_alt.es: Modelo 3D de un llavero con huella y nombre
+image_alt.en: 3D model of a keychain with a paw print and a name
+
+gallery:
+- file: llaveros-2.jpg
+  alt: Modelo 3D de un llavero con la cabeza de un lobo
+  caption.es: Otro de los llaveros.
+  caption.en: Another keychain.

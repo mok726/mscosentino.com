@@ -53,7 +53,7 @@ profiles:
   es: Mis diseños 3D y mis colecciones.
   en: My 3D designs and my collections.
 - site: Printables
-  url: https://www.printables.com/@marianok_884402
+  url: https://www.printables.com/@marianok
   es: Mi perfil en Printables.
   en: My Printables profile.
 - site: Instructables

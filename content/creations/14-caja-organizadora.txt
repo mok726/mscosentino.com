@@ -13,3 +13,17 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:4751282
+- site: Printables
+  url: https://www.printables.com/model/485518
+  es: Customizable Storage box en Printables
+  en: Customizable Storage box on Printables
+
+image: caja-organizadora-1.jpg
+image_alt.es: Modelo 3D de la caja organizadora
+image_alt.en: 3D model of the storage box
+
+gallery:
+- file: caja-organizadora-2.jpg
+  alt: Caja organizadora, otra altura
+  caption.es: Otra altura de la caja.
+  caption.en: Another box height.

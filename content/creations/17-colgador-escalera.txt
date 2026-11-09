@@ -11,3 +11,25 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:4459228
+- site: Printables
+  url: https://www.printables.com/model/485523
+  es: Ladder Hanger en Printables
+  en: Ladder Hanger on Printables
+
+image: colgador-escalera-foto-1.jpg
+image_alt.es: Colgador impreso en negro con la leyenda “¿Dónde está la escalera?”, montado bajo un estante
+image_alt.en: Black printed hanger with the legend “Where is the ladder?”, mounted under a shelf
+
+gallery:
+- file: colgador-escalera-foto-2.jpg
+  alt: El colgador sosteniendo el caño de la escalera
+  caption.es: El colgador con la escalera apoyada.
+  caption.en: The hanger holding the ladder.
+- file: colgador-escalera-foto-3.jpg
+  alt: Detalle del colgador impreso
+  caption.es: Detalle de la pieza impresa.
+  caption.en: Detail of the printed part.
+- file: colgador-escalera-1.jpg
+  alt: Modelo 3D del colgador
+  caption.es: El modelo 3D.
+  caption.en: The 3D model.

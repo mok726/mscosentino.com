@@ -1,0 +1,35 @@
+title.es: Manija de repuesto para tijera
+title.en: Scissors replacement handle
+kind: 3d
+when: 2024
+image: tijera-hero.jpg
+image_alt.es: Tijera con la manija reemplazada por una impresa en 3D
+image_alt.en: Scissors with a 3D-printed replacement handle
+summary.es: Manijas de reemplazo para unas tijeras rotas, modeladas en Onshape a partir de fotos, con una versión de agujero más grande.
+summary.en: Replacement handles for broken scissors, modeled in Onshape from photos, with a larger-hole version.
+
+body:
+- es: Tenía un par de tijeras idénticas con la manija rota en el mismo lugar, así que era hora de imprimir un reemplazo. Probé varios modelos de acá y de otros sitios y ninguno calzaba bien, así que hice uno nuevo a partir de fotos (una excelente excusa para aprender más Onshape): tracé las formas (manijas, hojas, partes rotas) y fui ajustando hasta lograr algo que se viera bien.
+  en: I had a couple of identical scissors with the handle broken at the exact same place, so it was time to print a replacement. I tried a few models found here and on other sites and none fit correctly, so I created a new one based on photos (a great excuse to learn more Onshape): I traced the shapes (handles, blades, broken parts) and played around until it looked good.
+- es: La primera impresión necesitó un poco de recorte para calzar (igual quedó en uso), así que incorporé esas correcciones al diseño. Como tengo dedos algo gruesos, para la segunda tijera hice una versión con agujeros más grandes.
+  en: The first print needed a little trimming to fit (it worked well enough to stay in use), so I added those corrections to the design. As I have somewhat thick fingers, I made a version with larger handle holes for my second pair.
+- es: Impresión: PLA, capa de 0,2 mm, boquilla de 0,4 mm, 5 perímetros, relleno del 35 %. El modelo editable está en [Onshape](https://cad.onshape.com/documents/6421b1188459cd826b1404ab/w/aafd97e9a63e163aedbdae26/e/65ad70af1623ee1a9635b46a). Licencia: Creative Commons Atribución–CompartirIgual 4.0.
+  en: Printing: PLA, 0.2 mm layers, 0.4 mm nozzle, 5 perimeters, 35% infill. The editable model is on [Onshape](https://cad.onshape.com/documents/6421b1188459cd826b1404ab/w/aafd97e9a63e163aedbdae26/e/65ad70af1623ee1a9635b46a). License: Creative Commons Attribution–ShareAlike 4.0.
+
+gallery:
+- file: tijera-foto-1.jpg
+  alt: Tijera con la manija impresa
+  caption.es: Una de las tijeras reparadas.
+  caption.en: One of the repaired scissors.
+- file: tijera-foto-2.jpg
+  alt: Tijera con la manija impresa
+  caption.es: Otra vista de la tijera.
+  caption.en: Another view of the scissors.
+- file: tijera-foto-3.jpg
+  alt: Tijera con la manija impresa
+  caption.es: La versión con agujero más grande.
+  caption.en: The larger-hole version.
+
+links:
+- site: Printables
+  url: https://www.printables.com/model/973811

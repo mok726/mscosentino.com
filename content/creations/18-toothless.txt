@@ -13,3 +13,7 @@ body:
 links:
 - site: Thingiverse
   url: https://www.thingiverse.com/thing:3890768
+
+image: toothless-1.jpg
+image_alt.es: Modelo 3D del exprimidor de dentífrico de Chimuelo
+image_alt.en: 3D model of the Toothless toothpaste squeezer

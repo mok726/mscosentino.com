@@ -1,0 +1,25 @@
+title.es: Puzzle del “cuadrado faltante” (dividido)
+title.en: “Missing Square” puzzle (split)
+kind: 3d
+when: 2023
+image: puzzle-hero.jpg
+image_alt.es: Dos triángulos del puzzle del cuadrado faltante impresos en colores
+image_alt.en: Two triangles of the missing square puzzle printed in several colors
+summary.es: Remake del puzzle “Triangle Missing Square” de ProfHankD, dividido en piezas para imprimir cada color por separado, más el cuadrado de 1x1 que “falta”.
+summary.en: A remake of ProfHankD's “Triangle Missing Square” puzzle, split into parts so each color prints separately, plus the “missing” 1x1 square.
+
+body:
+- es: Es un remake del puzzle “Triangle Missing Square” de ProfHankD. Lo dividí en modelos separados para imprimir cada pieza de un color distinto, y creé el cuadrado de 1x1 “que falta” por si se lo quiere usar.
+  en: This is a remake of the “Triangle Missing Square” puzzle by ProfHankD. I split it into separate models so each part can be printed in a different color, and I created the “missing” 1x1 square in case you want to use it.
+- es: Es un remix del modelo original de ProfHankD (Creative Commons Atribución). Licencia: Creative Commons Atribución 4.0.
+  en: It is a remix of the original model by ProfHankD (Creative Commons Attribution). License: Creative Commons Attribution 4.0.
+
+gallery:
+- file: puzzle-foto-1.jpg
+  alt: Dos triángulos del puzzle impresos en colores
+  caption.es: Las dos piezas armadas.
+  caption.en: The two assembled parts.
+
+links:
+- site: Printables
+  url: https://www.printables.com/model/648116
